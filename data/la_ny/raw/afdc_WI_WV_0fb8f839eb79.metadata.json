@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=WI%2CWV&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:52.730943+00:00",
+  "sha256_uncompressed": "edb1ac30a341c221d2e5f674f2299799c5fca9246215c3b47b996d1e1f25ca27",
+  "bytes_uncompressed": 3470369,
+  "cache_file": "raw/afdc_WI_WV_0fb8f839eb79.json.gz"
+}

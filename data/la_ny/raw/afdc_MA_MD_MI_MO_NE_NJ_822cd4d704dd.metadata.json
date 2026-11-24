@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=MA%2CMD%2CMI%2CMO%2CNE%2CNJ&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:32.001642+00:00",
+  "sha256_uncompressed": "7058f79f9ad7e5f0a6918c5c8522ac693c3c6829a29c3faed2eac4467b51ded1",
+  "bytes_uncompressed": 39405811,
+  "cache_file": "raw/afdc_MA_MD_MI_MO_NE_NJ_822cd4d704dd.json.gz"
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "vehicle": {
+    "name": "Tesla Model 3 Long Range AWD",
+    "reference_year": 2024,
+    "battery_kwh": 75.0,
+    "peak_kw": 250.0,
+    "average_energy_kwh_per_100_miles": 26.0,
+    "km_per_mile": 1.609344,
+    "consumption_basis": "EPA combined wall energy used as conservative battery-draw proxy; recharge losses not subtracted",
+    "capacity_basis": "75 kWh usable estimate; actual pack/year varies"
+  },
+  "trip": {
+    "initial_soc": 1.0,
+    "reserve_fraction": 0.1,
+    "alternative_initial_soc": 0.8,
+    "basis": "Experiment policies; setup is estimated, not a vehicle specification"
+  },
+  "numerics": {
+    "step_kwh": 0.25,
+    "refinement_steps_kwh": [
+      0.5,
+      0.25
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.fueleconomy.gov/feg/noframes/47908.shtml",
+      "supports": "2024 Long Range AWD combined 26 kWh/100 miles, includes recharge losses"
+    },
+    {
+      "url": "https://www.tesla.com/model3",
+      "supports": "Configuration-dependent 250 kW maximum"
+    }
+  ],
+  "sources_checked": "2026-11-23"
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=IA%2CIL%2CIN%2CKS%2CKY%2CLA&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:22.664953+00:00",
+  "sha256_uncompressed": "d6ff0caedaf60a802302c607385830e1c957681f992cab2f4406bf32164ecb1e",
+  "bytes_uncompressed": 14782487,
+  "cache_file": "raw/afdc_IA_IL_IN_KS_KY_LA_f24e72b8263a.json.gz"
+}

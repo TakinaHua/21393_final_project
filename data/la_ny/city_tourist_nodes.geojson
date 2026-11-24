@@ -1,0 +1,1903 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2437,
+          34.0522
+        ]
+      },
+      "properties": {
+        "id": "stop_000",
+        "name": "Los Angeles",
+        "state": "CA",
+        "kind": "endpoint",
+        "longitude": -118.2437,
+        "latitude": 34.0522,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -118.243564,
+        "osrm_snapped_latitude": 34.052335,
+        "osrm_snap_distance_m": 19.54038325,
+        "osrm_road_name": "West 1st Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      },
+      "properties": {
+        "id": "stop_001",
+        "name": "New York City",
+        "state": "NY",
+        "kind": "endpoint",
+        "longitude": -74.006,
+        "latitude": 40.7128,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -74.005625,
+        "osrm_snapped_latitude": 40.712153,
+        "osrm_snap_distance_m": 78.52333229,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.074,
+          33.4484
+        ]
+      },
+      "properties": {
+        "id": "stop_002",
+        "name": "Phoenix",
+        "state": "AZ",
+        "kind": "city_center",
+        "longitude": -112.074,
+        "latitude": 33.4484,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -112.073805,
+        "osrm_snapped_latitude": 33.448426,
+        "osrm_snap_distance_m": 18.36334379,
+        "osrm_road_name": "North Central Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.2896,
+          34.7465
+        ]
+      },
+      "properties": {
+        "id": "stop_003",
+        "name": "Little Rock",
+        "state": "AR",
+        "kind": "city_center",
+        "longitude": -92.2896,
+        "latitude": 34.7465,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -92.289582,
+        "osrm_snapped_latitude": 34.746501,
+        "osrm_snap_distance_m": 1.65239366,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9903,
+          39.7392
+        ]
+      },
+      "properties": {
+        "id": "stop_004",
+        "name": "Denver",
+        "state": "CO",
+        "kind": "city_center",
+        "longitude": -104.9903,
+        "latitude": 39.7392,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -104.990291,
+        "osrm_snapped_latitude": 39.738466,
+        "osrm_snap_distance_m": 81.49919765,
+        "osrm_road_name": "West 14th Avenue / West 14th Avenue Parkway / Bannock Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.6851,
+          41.7637
+        ]
+      },
+      "properties": {
+        "id": "stop_005",
+        "name": "Hartford",
+        "state": "CT",
+        "kind": "city_center",
+        "longitude": -72.6851,
+        "latitude": 41.7637,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -72.685307,
+        "osrm_snapped_latitude": 41.763708,
+        "osrm_snap_distance_m": 17.23331253,
+        "osrm_road_name": "Armory Road",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5466,
+          39.7447
+        ]
+      },
+      "properties": {
+        "id": "stop_006",
+        "name": "Wilmington",
+        "state": "DE",
+        "kind": "city_center",
+        "longitude": -75.5466,
+        "latitude": 39.7447,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -75.546653,
+        "osrm_snapped_latitude": 39.744616,
+        "osrm_snap_distance_m": 10.37452138,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.2023,
+          43.615
+        ]
+      },
+      "properties": {
+        "id": "stop_069",
+        "name": "Boise",
+        "state": "ID",
+        "kind": "city_center",
+        "longitude": -116.2023,
+        "latitude": 43.615,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -116.20228,
+        "osrm_snapped_latitude": 43.615021,
+        "osrm_snap_distance_m": 2.837156344,
+        "osrm_road_name": "West Main Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6298,
+          41.8781
+        ]
+      },
+      "properties": {
+        "id": "stop_007",
+        "name": "Chicago",
+        "state": "IL",
+        "kind": "city_center",
+        "longitude": -87.6298,
+        "latitude": 41.8781,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -87.629771,
+        "osrm_snapped_latitude": 41.8781,
+        "osrm_snap_distance_m": 2.407368586,
+        "osrm_road_name": "South Federal Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1581,
+          39.7684
+        ]
+      },
+      "properties": {
+        "id": "stop_008",
+        "name": "Indianapolis",
+        "state": "IN",
+        "kind": "city_center",
+        "longitude": -86.1581,
+        "latitude": 39.7684,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -86.158263,
+        "osrm_snapped_latitude": 39.768126,
+        "osrm_snap_distance_m": 33.47434288,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.625,
+          41.5868
+        ]
+      },
+      "properties": {
+        "id": "stop_009",
+        "name": "Des Moines",
+        "state": "IA",
+        "kind": "city_center",
+        "longitude": -93.625,
+        "latitude": 41.5868,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -93.624959,
+        "osrm_snapped_latitude": 41.586809,
+        "osrm_snap_distance_m": 3.562499263,
+        "osrm_road_name": "6th Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.3301,
+          37.6872
+        ]
+      },
+      "properties": {
+        "id": "stop_010",
+        "name": "Wichita",
+        "state": "KS",
+        "kind": "city_center",
+        "longitude": -97.3301,
+        "latitude": 37.6872,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -97.330374,
+        "osrm_snapped_latitude": 37.6872,
+        "osrm_snap_distance_m": 24.17191456,
+        "osrm_road_name": "North Santa Fe Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7585,
+          38.2527
+        ]
+      },
+      "properties": {
+        "id": "stop_011",
+        "name": "Louisville",
+        "state": "KY",
+        "kind": "city_center",
+        "longitude": -85.7585,
+        "latitude": 38.2527,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -85.758495,
+        "osrm_snapped_latitude": 38.252731,
+        "osrm_snap_distance_m": 3.468755145,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0715,
+          29.9511
+        ]
+      },
+      "properties": {
+        "id": "stop_012",
+        "name": "New Orleans",
+        "state": "LA",
+        "kind": "city_center",
+        "longitude": -90.0715,
+        "latitude": 29.9511,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -90.071471,
+        "osrm_snapped_latitude": 29.951094,
+        "osrm_snap_distance_m": 2.876747037,
+        "osrm_road_name": "Carondelet Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6122,
+          39.2904
+        ]
+      },
+      "properties": {
+        "id": "stop_013",
+        "name": "Baltimore",
+        "state": "MD",
+        "kind": "city_center",
+        "longitude": -76.6122,
+        "latitude": 39.2904,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -76.612199,
+        "osrm_snapped_latitude": 39.290407,
+        "osrm_snap_distance_m": 0.7819210604,
+        "osrm_road_name": "East Fayette Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0589,
+          42.3601
+        ]
+      },
+      "properties": {
+        "id": "stop_014",
+        "name": "Boston",
+        "state": "MA",
+        "kind": "city_center",
+        "longitude": -71.0589,
+        "latitude": 42.3601,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -71.058454,
+        "osrm_snapped_latitude": 42.359657,
+        "osrm_snap_distance_m": 61.4073259,
+        "osrm_road_name": "Franklin Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0458,
+          42.3314
+        ]
+      },
+      "properties": {
+        "id": "stop_015",
+        "name": "Detroit",
+        "state": "MI",
+        "kind": "city_center",
+        "longitude": -83.0458,
+        "latitude": 42.3314,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -83.0458,
+        "osrm_snapped_latitude": 42.3314,
+        "osrm_snap_distance_m": 0,
+        "osrm_road_name": "Cadillac Square",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.265,
+          44.9778
+        ]
+      },
+      "properties": {
+        "id": "stop_070",
+        "name": "Minneapolis",
+        "state": "MN",
+        "kind": "city_center",
+        "longitude": -93.265,
+        "latitude": 44.9778,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -93.265031,
+        "osrm_snapped_latitude": 44.977765,
+        "osrm_snap_distance_m": 4.594400234,
+        "osrm_road_name": "South 4th Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1994,
+          38.627
+        ]
+      },
+      "properties": {
+        "id": "stop_016",
+        "name": "St. Louis",
+        "state": "MO",
+        "kind": "city_center",
+        "longitude": -90.1994,
+        "latitude": 38.627,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -90.199631,
+        "osrm_snapped_latitude": 38.627075,
+        "osrm_snap_distance_m": 21.77074388,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9345,
+          41.2565
+        ]
+      },
+      "properties": {
+        "id": "stop_017",
+        "name": "Omaha",
+        "state": "NE",
+        "kind": "city_center",
+        "longitude": -95.9345,
+        "latitude": 41.2565,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -95.934539,
+        "osrm_snapped_latitude": 41.2565,
+        "osrm_snap_distance_m": 3.267596271,
+        "osrm_road_name": "South 14th Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1398,
+          36.1699
+        ]
+      },
+      "properties": {
+        "id": "stop_018",
+        "name": "Las Vegas",
+        "state": "NV",
+        "kind": "city_center",
+        "longitude": -115.1398,
+        "latitude": 36.1699,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -115.139925,
+        "osrm_snapped_latitude": 36.169712,
+        "osrm_snap_distance_m": 23.69891783,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1724,
+          40.7357
+        ]
+      },
+      "properties": {
+        "id": "stop_019",
+        "name": "Newark",
+        "state": "NJ",
+        "kind": "city_center",
+        "longitude": -74.1724,
+        "latitude": 40.7357,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -74.172414,
+        "osrm_snapped_latitude": 40.735672,
+        "osrm_snap_distance_m": 3.326722076,
+        "osrm_road_name": "Market Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.6504,
+          35.0844
+        ]
+      },
+      "properties": {
+        "id": "stop_020",
+        "name": "Albuquerque",
+        "state": "NM",
+        "kind": "city_center",
+        "longitude": -106.6504,
+        "latitude": 35.0844,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -106.6504,
+        "osrm_snapped_latitude": 35.084401,
+        "osrm_snap_distance_m": 0.1109419482,
+        "osrm_road_name": "Central Avenue Northwest",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.9988,
+          39.9612
+        ]
+      },
+      "properties": {
+        "id": "stop_021",
+        "name": "Columbus",
+        "state": "OH",
+        "kind": "city_center",
+        "longitude": -82.9988,
+        "latitude": 39.9612,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -82.9982,
+        "osrm_snapped_latitude": 39.960651,
+        "osrm_snap_distance_m": 79.64246151,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5164,
+          35.4676
+        ]
+      },
+      "properties": {
+        "id": "stop_022",
+        "name": "Oklahoma City",
+        "state": "OK",
+        "kind": "city_center",
+        "longitude": -97.5164,
+        "latitude": 35.4676,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -97.516414,
+        "osrm_snapped_latitude": 35.467599,
+        "osrm_snap_distance_m": 1.275439782,
+        "osrm_road_name": "North Robinson Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6765,
+          45.5231
+        ]
+      },
+      "properties": {
+        "id": "stop_023",
+        "name": "Portland",
+        "state": "OR",
+        "kind": "city_center",
+        "longitude": -122.6765,
+        "latitude": 45.5231,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -122.6765,
+        "osrm_snapped_latitude": 45.52311,
+        "osrm_snap_distance_m": 1.111420373,
+        "osrm_road_name": "West Burnside Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1652,
+          39.9526
+        ]
+      },
+      "properties": {
+        "id": "stop_024",
+        "name": "Philadelphia",
+        "state": "PA",
+        "kind": "city_center",
+        "longitude": -75.1652,
+        "latitude": 39.9526,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -75.16521,
+        "osrm_snapped_latitude": 39.952602,
+        "osrm_snap_distance_m": 0.8826421889,
+        "osrm_road_name": "North 15th Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7311,
+          43.5446
+        ]
+      },
+      "properties": {
+        "id": "stop_071",
+        "name": "Sioux Falls",
+        "state": "SD",
+        "kind": "city_center",
+        "longitude": -96.7311,
+        "latitude": 43.5446,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -96.731006,
+        "osrm_snapped_latitude": 43.544559,
+        "osrm_snap_distance_m": 8.859963588,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7816,
+          36.1627
+        ]
+      },
+      "properties": {
+        "id": "stop_025",
+        "name": "Nashville",
+        "state": "TN",
+        "kind": "city_center",
+        "longitude": -86.7816,
+        "latitude": 36.1627,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -86.781488,
+        "osrm_snapped_latitude": 36.162747,
+        "osrm_snap_distance_m": 11.34565345,
+        "osrm_road_name": "6th Avenue North",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.797,
+          32.7767
+        ]
+      },
+      "properties": {
+        "id": "stop_026",
+        "name": "Dallas",
+        "state": "TX",
+        "kind": "city_center",
+        "longitude": -96.797,
+        "latitude": 32.7767,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -96.796754,
+        "osrm_snapped_latitude": 32.775944,
+        "osrm_snap_distance_m": 86.95094004,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.891,
+          40.7608
+        ]
+      },
+      "properties": {
+        "id": "stop_027",
+        "name": "Salt Lake City",
+        "state": "UT",
+        "kind": "city_center",
+        "longitude": -111.891,
+        "latitude": 40.7608,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -111.890995,
+        "osrm_snapped_latitude": 40.7608,
+        "osrm_snap_distance_m": 0.4221032247,
+        "osrm_road_name": "Main Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2121,
+          44.4759
+        ]
+      },
+      "properties": {
+        "id": "stop_028",
+        "name": "Burlington",
+        "state": "VT",
+        "kind": "city_center",
+        "longitude": -73.2121,
+        "latitude": 44.4759,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -73.212104,
+        "osrm_snapped_latitude": 44.475959,
+        "osrm_snap_distance_m": 6.563889541,
+        "osrm_road_name": "Main Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.436,
+          37.5407
+        ]
+      },
+      "properties": {
+        "id": "stop_029",
+        "name": "Richmond",
+        "state": "VA",
+        "kind": "city_center",
+        "longitude": -77.436,
+        "latitude": 37.5407,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -77.43597,
+        "osrm_snapped_latitude": 37.540732,
+        "osrm_snap_distance_m": 4.432417478,
+        "osrm_road_name": "East Grace Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6326,
+          38.3498
+        ]
+      },
+      "properties": {
+        "id": "stop_030",
+        "name": "Charleston",
+        "state": "WV",
+        "kind": "city_center",
+        "longitude": -81.6326,
+        "latitude": 38.3498,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -81.632578,
+        "osrm_snapped_latitude": 38.349779,
+        "osrm_snap_distance_m": 3.02235889,
+        "osrm_road_name": "Dickinson Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9065,
+          43.0389
+        ]
+      },
+      "properties": {
+        "id": "stop_031",
+        "name": "Milwaukee",
+        "state": "WI",
+        "kind": "city_center",
+        "longitude": -87.9065,
+        "latitude": 43.0389,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -87.906566,
+        "osrm_snapped_latitude": 43.038896,
+        "osrm_snap_distance_m": 5.397843886,
+        "osrm_road_name": "North Milwaukee Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8202,
+          41.14
+        ]
+      },
+      "properties": {
+        "id": "stop_072",
+        "name": "Cheyenne",
+        "state": "WY",
+        "kind": "city_center",
+        "longitude": -104.8202,
+        "latitude": 41.14,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -104.820056,
+        "osrm_snapped_latitude": 41.13978,
+        "osrm_snap_distance_m": 27.26117178,
+        "osrm_road_name": "West 24th Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1611,
+          32.7157
+        ]
+      },
+      "properties": {
+        "id": "stop_032",
+        "name": "San Diego",
+        "state": "CA",
+        "kind": "city_center",
+        "longitude": -117.1611,
+        "latitude": 32.7157,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -117.1611,
+        "osrm_snapped_latitude": 32.715696,
+        "osrm_snap_distance_m": 0.4435982998,
+        "osrm_road_name": "East Broadway",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      },
+      "properties": {
+        "id": "stop_033",
+        "name": "San Francisco",
+        "state": "CA",
+        "kind": "city_center",
+        "longitude": -122.4194,
+        "latitude": 37.7749,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -122.419449,
+        "osrm_snapped_latitude": 37.774939,
+        "osrm_snap_distance_m": 6.113370478,
+        "osrm_road_name": "Market Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.0173,
+          34.8958
+        ]
+      },
+      "properties": {
+        "id": "stop_034",
+        "name": "Barstow",
+        "state": "CA",
+        "kind": "city_center",
+        "longitude": -117.0173,
+        "latitude": 34.8958,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -117.017357,
+        "osrm_snapped_latitude": 34.8958,
+        "osrm_snap_distance_m": 5.211326305,
+        "osrm_road_name": "Melissa Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.6513,
+          35.1983
+        ]
+      },
+      "properties": {
+        "id": "stop_035",
+        "name": "Flagstaff",
+        "state": "AZ",
+        "kind": "city_center",
+        "longitude": -111.6513,
+        "latitude": 35.1983,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -111.651382,
+        "osrm_snapped_latitude": 35.198323,
+        "osrm_snap_distance_m": 7.893478068,
+        "osrm_road_name": "Humphreys Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.9378,
+          35.687
+        ]
+      },
+      "properties": {
+        "id": "stop_036",
+        "name": "Santa Fe",
+        "state": "NM",
+        "kind": "city_center",
+        "longitude": -105.9378,
+        "latitude": 35.687,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -105.937839,
+        "osrm_snapped_latitude": 35.686891,
+        "osrm_snap_distance_m": 12.59873244,
+        "osrm_road_name": "East San Francisco Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.8313,
+          35.222
+        ]
+      },
+      "properties": {
+        "id": "stop_037",
+        "name": "Amarillo",
+        "state": "TX",
+        "kind": "city_center",
+        "longitude": -101.8313,
+        "latitude": 35.222,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -101.8313,
+        "osrm_snapped_latitude": 35.221964,
+        "osrm_snap_distance_m": 3.994009217,
+        "osrm_road_name": "East Amarillo Boulevard",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3698,
+          29.7604
+        ]
+      },
+      "properties": {
+        "id": "stop_038",
+        "name": "Houston",
+        "state": "TX",
+        "kind": "city_center",
+        "longitude": -95.3698,
+        "latitude": 29.7604,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -95.369838,
+        "osrm_snapped_latitude": 29.760422,
+        "osrm_snap_distance_m": 4.410293754,
+        "osrm_road_name": "Bagby Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9928,
+          36.154
+        ]
+      },
+      "properties": {
+        "id": "stop_039",
+        "name": "Tulsa",
+        "state": "OK",
+        "kind": "city_center",
+        "longitude": -95.9928,
+        "latitude": 36.154,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -95.992801,
+        "osrm_snapped_latitude": 36.154,
+        "osrm_snap_distance_m": 0.08996406291,
+        "osrm_road_name": "South Boulder Avenue West",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.5786,
+          39.0997
+        ]
+      },
+      "properties": {
+        "id": "stop_040",
+        "name": "Kansas City",
+        "state": "MO",
+        "kind": "city_center",
+        "longitude": -94.5786,
+        "latitude": 39.0997,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -94.578557,
+        "osrm_snapped_latitude": 39.099699,
+        "osrm_snap_distance_m": 3.722655461,
+        "osrm_road_name": "Oak Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.512,
+          39.1031
+        ]
+      },
+      "properties": {
+        "id": "stop_041",
+        "name": "Cincinnati",
+        "state": "OH",
+        "kind": "city_center",
+        "longitude": -84.512,
+        "latitude": 39.1031,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -84.511804,
+        "osrm_snapped_latitude": 39.10313,
+        "osrm_snap_distance_m": 17.27299436,
+        "osrm_road_name": "Walnut Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6944,
+          41.4993
+        ]
+      },
+      "properties": {
+        "id": "stop_042",
+        "name": "Cleveland",
+        "state": "OH",
+        "kind": "city_center",
+        "longitude": -81.6944,
+        "latitude": 41.4993,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -81.694487,
+        "osrm_snapped_latitude": 41.499257,
+        "osrm_snap_distance_m": 8.695754133,
+        "osrm_road_name": "West Roadway",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9959,
+          40.4406
+        ]
+      },
+      "properties": {
+        "id": "stop_043",
+        "name": "Pittsburgh",
+        "state": "PA",
+        "kind": "city_center",
+        "longitude": -79.9959,
+        "latitude": 40.4406,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -79.995935,
+        "osrm_snapped_latitude": 40.440614,
+        "osrm_snap_distance_m": 3.352418249,
+        "osrm_road_name": "Grant Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8784,
+          42.8864
+        ]
+      },
+      "properties": {
+        "id": "stop_044",
+        "name": "Buffalo",
+        "state": "NY",
+        "kind": "city_center",
+        "longitude": -78.8784,
+        "latitude": 42.8864,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -78.878801,
+        "osrm_snapped_latitude": 42.886463,
+        "osrm_snap_distance_m": 33.50328385,
+        "osrm_road_name": "Niagara Square",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7562,
+          42.6526
+        ]
+      },
+      "properties": {
+        "id": "stop_045",
+        "name": "Albany",
+        "state": "NY",
+        "kind": "city_center",
+        "longitude": -73.7562,
+        "latitude": 42.6526,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -73.756156,
+        "osrm_snapped_latitude": 42.652641,
+        "osrm_snap_distance_m": 5.809631009,
+        "osrm_road_name": "Washington Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.252,
+          41.6764
+        ]
+      },
+      "properties": {
+        "id": "stop_046",
+        "name": "South Bend",
+        "state": "IN",
+        "kind": "city_center",
+        "longitude": -86.252,
+        "latitude": 41.6764,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -86.251987,
+        "osrm_snapped_latitude": 41.6764,
+        "osrm_snap_distance_m": 1.082523008,
+        "osrm_road_name": "North Main Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.6752,
+          39.0473
+        ]
+      },
+      "properties": {
+        "id": "stop_047",
+        "name": "Topeka",
+        "state": "KS",
+        "kind": "city_center",
+        "longitude": -95.6752,
+        "latitude": 39.0473,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -95.67517,
+        "osrm_snapped_latitude": 39.047292,
+        "osrm_snap_distance_m": 2.74549403,
+        "osrm_road_name": "South Kansas Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.049,
+          35.1495
+        ]
+      },
+      "properties": {
+        "id": "stop_048",
+        "name": "Memphis",
+        "state": "TN",
+        "kind": "city_center",
+        "longitude": -90.049,
+        "latitude": 35.1495,
+        "has_charger": false,
+        "coordinate_basis": "Curated representative city-center coordinate; OSRM snapping recorded separately",
+        "reference_url": "https://www.openstreetmap.org/",
+        "osrm_snapped_longitude": -90.048934,
+        "osrm_snapped_latitude": 35.149668,
+        "osrm_snap_distance_m": 19.5852078,
+        "osrm_road_name": "Poplar Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.495,
+          34.0101
+        ]
+      },
+      "properties": {
+        "id": "stop_049",
+        "name": "Santa Monica Pier approach",
+        "state": "CA",
+        "kind": "tourist_stop",
+        "longitude": -118.495,
+        "latitude": 34.0101,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.santamonicapier.org/",
+        "osrm_snapped_longitude": -118.495046,
+        "osrm_snapped_latitude": 34.010067,
+        "osrm_snap_distance_m": 5.607877406,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.58,
+          37.7489
+        ]
+      },
+      "properties": {
+        "id": "stop_050",
+        "name": "Yosemite Valley visitor area",
+        "state": "CA",
+        "kind": "tourist_stop",
+        "longitude": -119.58,
+        "latitude": 37.7489,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/yose/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -119.580089,
+        "osrm_snapped_latitude": 37.748496,
+        "osrm_snap_distance_m": 45.52176462,
+        "osrm_road_name": "Ahwahnee Drive",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1092,
+          36.059
+        ]
+      },
+      "properties": {
+        "id": "stop_051",
+        "name": "Grand Canyon South Rim visitor area",
+        "state": "AZ",
+        "kind": "tourist_stop",
+        "longitude": -112.1092,
+        "latitude": 36.059,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/grca/planyourvisit/directions_s_rim.htm",
+        "osrm_snapped_longitude": -112.109251,
+        "osrm_snapped_latitude": 36.059421,
+        "osrm_snap_distance_m": 46.93967291,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.7817,
+          35.0656
+        ]
+      },
+      "properties": {
+        "id": "stop_052",
+        "name": "Petrified Forest Painted Desert visitor area",
+        "state": "AZ",
+        "kind": "tourist_stop",
+        "longitude": -109.7817,
+        "latitude": 35.0656,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/pefo/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -109.781828,
+        "osrm_snapped_latitude": 35.065682,
+        "osrm_snap_distance_m": 14.80023789,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.7378,
+          36.0161
+        ]
+      },
+      "properties": {
+        "id": "stop_053",
+        "name": "Hoover Dam visitor approach",
+        "state": "NV",
+        "kind": "tourist_stop",
+        "longitude": -114.7378,
+        "latitude": 36.0161,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.usbr.gov/lc/hooverdam/",
+        "osrm_snapped_longitude": -114.737517,
+        "osrm_snapped_latitude": 36.016409,
+        "osrm_snap_distance_m": 42.73445976,
+        "osrm_road_name": "Hoover Dam Access Road",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.987,
+          37.198
+        ]
+      },
+      "properties": {
+        "id": "stop_054",
+        "name": "Zion Springdale visitor approach",
+        "state": "UT",
+        "kind": "tourist_stop",
+        "longitude": -112.987,
+        "latitude": 37.198,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/zion/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -112.986932,
+        "osrm_snapped_latitude": 37.197945,
+        "osrm_snap_distance_m": 8.586411113,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.619,
+          38.6165
+        ]
+      },
+      "properties": {
+        "id": "stop_055",
+        "name": "Arches visitor center approach",
+        "state": "UT",
+        "kind": "tourist_stop",
+        "longitude": -109.619,
+        "latitude": 38.6165,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/arch/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -109.618899,
+        "osrm_snapped_latitude": 38.616303,
+        "osrm_snap_distance_m": 23.57104451,
+        "osrm_road_name": "Main Park Road",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8708,
+          38.878
+        ]
+      },
+      "properties": {
+        "id": "stop_056",
+        "name": "Garden of the Gods visitor approach",
+        "state": "CO",
+        "kind": "tourist_stop",
+        "longitude": -104.8708,
+        "latitude": 38.878,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://coloradosprings.gov/garden-gods",
+        "osrm_snapped_longitude": -104.870788,
+        "osrm_snapped_latitude": 38.877966,
+        "osrm_snap_distance_m": 3.915460816,
+        "osrm_road_name": "North 30th Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.9377,
+          35.687
+        ]
+      },
+      "properties": {
+        "id": "stop_057",
+        "name": "Santa Fe Plaza",
+        "state": "NM",
+        "kind": "tourist_stop",
+        "longitude": -105.9377,
+        "latitude": 35.687,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.santafenm.gov/",
+        "osrm_snapped_longitude": -105.937747,
+        "osrm_snapped_latitude": 35.68687,
+        "osrm_snap_distance_m": 15.03840706,
+        "osrm_road_name": "East San Francisco Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.987,
+          35.1872
+        ]
+      },
+      "properties": {
+        "id": "stop_058",
+        "name": "Cadillac Ranch frontage road",
+        "state": "TX",
+        "kind": "tourist_stop",
+        "longitude": -101.987,
+        "latitude": 35.1872,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.visitamarillo.com/",
+        "osrm_snapped_longitude": -101.987321,
+        "osrm_snapped_latitude": 35.189054,
+        "osrm_snap_distance_m": 207.7578336,
+        "osrm_road_name": "",
+        "access_review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0552,
+          34.5136
+        ]
+      },
+      "properties": {
+        "id": "stop_059",
+        "name": "Hot Springs national park visitor area",
+        "state": "AR",
+        "kind": "tourist_stop",
+        "longitude": -93.0552,
+        "latitude": 34.5136,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/hosp/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -93.054743,
+        "osrm_snapped_latitude": 34.513357,
+        "osrm_snap_distance_m": 49.87135962,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.187,
+          38.6245
+        ]
+      },
+      "properties": {
+        "id": "stop_060",
+        "name": "Gateway Arch downtown approach",
+        "state": "MO",
+        "kind": "tourist_stop",
+        "longitude": -90.187,
+        "latitude": 38.6245,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/jeff/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -90.187459,
+        "osrm_snapped_latitude": 38.624631,
+        "osrm_snap_distance_m": 42.53371563,
+        "osrm_road_name": "Third Street Expressway",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6245,
+          41.8826
+        ]
+      },
+      "properties": {
+        "id": "stop_061",
+        "name": "Millennium Park street approach",
+        "state": "IL",
+        "kind": "tourist_stop",
+        "longitude": -87.6245,
+        "latitude": 41.8826,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+        "osrm_snapped_longitude": -87.624515,
+        "osrm_snapped_latitude": 41.8826,
+        "osrm_snap_distance_m": 1.245190648,
+        "osrm_road_name": "North Michigan Avenue",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5369,
+          35.685
+        ]
+      },
+      "properties": {
+        "id": "stop_062",
+        "name": "Great Smoky Mountains Sugarlands visitor area",
+        "state": "TN",
+        "kind": "tourist_stop",
+        "longitude": -83.5369,
+        "latitude": 35.685,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/grsm/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -83.536906,
+        "osrm_snapped_latitude": 35.684895,
+        "osrm_snap_distance_m": 11.6627202,
+        "osrm_road_name": "Sugarlands Visitor Center Bus Parking",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1,
+          37.186
+        ]
+      },
+      "properties": {
+        "id": "stop_063",
+        "name": "Mammoth Cave visitor area",
+        "state": "KY",
+        "kind": "tourist_stop",
+        "longitude": -86.1,
+        "latitude": 37.186,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/maca/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -86.100183,
+        "osrm_snapped_latitude": 37.185687,
+        "osrm_snap_distance_m": 38.35074863,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.231,
+          39.8117
+        ]
+      },
+      "properties": {
+        "id": "stop_064",
+        "name": "Gettysburg visitor center approach",
+        "state": "PA",
+        "kind": "tourist_stop",
+        "longitude": -77.231,
+        "latitude": 39.8117,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/gett/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -77.231286,
+        "osrm_snapped_latitude": 39.811664,
+        "osrm_snap_distance_m": 24.80899211,
+        "osrm_road_name": "Taneytown Road",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.062,
+          43.084
+        ]
+      },
+      "properties": {
+        "id": "stop_065",
+        "name": "Niagara Falls visitor approach",
+        "state": "NY",
+        "kind": "tourist_stop",
+        "longitude": -79.062,
+        "latitude": 43.084,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://parks.ny.gov/parks/niagarafalls",
+        "osrm_snapped_longitude": -79.062019,
+        "osrm_snapped_latitude": 43.084007,
+        "osrm_snap_distance_m": 1.731813587,
+        "osrm_road_name": "1st Street",
+        "access_review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0488,
+          40.7043
+        ]
+      },
+      "properties": {
+        "id": "stop_066",
+        "name": "Liberty State Park visitor approach",
+        "state": "NJ",
+        "kind": "tourist_stop",
+        "longitude": -74.0488,
+        "latitude": 40.7043,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://dep.nj.gov/parksandforests/parks/libertystatepark/",
+        "osrm_snapped_longitude": -74.047571,
+        "osrm_snapped_latitude": 40.704043,
+        "osrm_snap_distance_m": 107.6815684,
+        "osrm_road_name": "Freedom Way",
+        "access_review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1558,
+          38.0701
+        ]
+      },
+      "properties": {
+        "id": "stop_067",
+        "name": "New River Gorge Canyon Rim visitor area",
+        "state": "WV",
+        "kind": "tourist_stop",
+        "longitude": -81.1558,
+        "latitude": 38.0701,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -81.155583,
+        "osrm_snapped_latitude": 38.069037,
+        "osrm_snap_distance_m": 119.5171544,
+        "osrm_road_name": "",
+        "access_review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.183,
+          38.905
+        ]
+      },
+      "properties": {
+        "id": "stop_068",
+        "name": "Shenandoah Front Royal entrance approach",
+        "state": "VA",
+        "kind": "tourist_stop",
+        "longitude": -78.183,
+        "latitude": 38.905,
+        "has_charger": false,
+        "coordinate_basis": "Curated approximate road-access approach; verify entrance/parking before real travel",
+        "reference_url": "https://www.nps.gov/shen/planyourvisit/directions.htm",
+        "osrm_snapped_longitude": -78.183257,
+        "osrm_snapped_latitude": 38.904359,
+        "osrm_snap_distance_m": 74.56831253,
+        "osrm_road_name": "",
+        "access_review_required": false
+      }
+    }
+  ]
+}

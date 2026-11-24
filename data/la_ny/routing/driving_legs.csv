@@ -1,0 +1,15 @@
+leg,source,destination,from_name,to_name,distance_km,driving_min,energy_kwh
+1,stop_000,afdc_253745,Los Angeles,Green Tree Inn,129.6965,92.95,20.953313896842435
+2,afdc_253745,afdc_405693,Green Tree Inn,"Moapa, NV - Tesla Supercharger",381.7383,255.45499999999998,61.672307474349786
+3,afdc_405693,afdc_327925,"Moapa, NV - Tesla Supercharger","Richfield, UT - West 1250 South - Tesla Supercharger",373.282,233.15,60.30613715899148
+4,afdc_327925,afdc_420787,"Richfield, UT - West 1250 South - Tesla Supercharger","Fruita, CO Rechargery Relay - Kokopelli Blvd",345.6995,208.67666666666668,55.850004722421055
+5,afdc_420787,afdc_153788,"Fruita, CO Rechargery Relay - Kokopelli Blvd","Idaho Springs, CO - Tesla Supercharger",356.86420000000004,245.87166666666664,57.653734689413824
+6,afdc_153788,afdc_122334,"Idaho Springs, CO - Tesla Supercharger","Brush, CO - Tesla Supercharger",192.18,129.67166666666668,31.047930088284417
+7,afdc_122334,afdc_222343,"Brush, CO - Tesla Supercharger","North Platte, NE - Tesla Supercharger",277.922,175.66,44.90010836713593
+8,afdc_222343,afdc_470552,"North Platte, NE - Tesla Supercharger",Shoemaker's Travel Center - Tesla Supercharger,353.529,225.87,57.11491141732283
+9,afdc_470552,afdc_220195,Shoemaker's Travel Center - Tesla Supercharger,"Grinnell, IA - Tesla Supercharger",390.7911,265.01666666666665,63.13484624791218
+10,afdc_220195,afdc_459635,"Grinnell, IA - Tesla Supercharger",Walmart EV Charging,381.853,259.18333333333334,61.69083800604469
+11,afdc_459635,afdc_261472,Walmart EV Charging,"West Unity, OH - Tiffin River Service Plaza - Tesla Supercharger",362.5166,259.34,58.56691670643441
+12,afdc_261472,afdc_220196,"West Unity, OH - Tiffin River Service Plaza - Tesla Supercharger","Girard, OH - Tesla Supercharger",332.51259999999996,225.93333333333334,53.71957518094328
+13,afdc_220196,afdc_395412,"Girard, OH - Tesla Supercharger","Milton, PA - Tesla Supercharger",362.859,244.8,58.62223365545215
+14,afdc_395412,stop_001,"Milton, PA - Tesla Supercharger",New York City,268.3313,208.50833333333333,43.35066834685436

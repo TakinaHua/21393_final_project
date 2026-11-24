@@ -1,0 +1,37 @@
+state,name,selection,stations,dc_fast_stations,dc_fast_missing_reported_power
+AR,Arkansas,adjacent,385,67,0
+AZ,Arizona,crossed,1584,228,0
+CA,California,crossed,20701,2781,5
+CO,Colorado,crossed,2961,494,0
+CT,Connecticut,adjacent,1669,195,0
+DE,Delaware,adjacent,234,56,0
+IA,Iowa,crossed,485,151,0
+ID,Idaho,adjacent,257,89,1
+IL,Illinois,crossed,1966,645,0
+IN,Indiana,crossed,736,227,0
+KS,Kansas,crossed,593,88,0
+KY,Kentucky,crossed,411,117,0
+LA,Louisiana,adjacent,258,96,0
+MA,Massachusetts,adjacent,4652,538,0
+MD,Maryland,adjacent,1686,368,0
+MI,Michigan,adjacent,2096,570,4
+MN,Minnesota,adjacent,1169,323,26
+MO,Missouri,crossed,1342,226,1
+NE,Nebraska,crossed,338,99,0
+NJ,New Jersey,crossed,2175,431,2
+NM,New Mexico,crossed,500,179,0
+NV,Nevada,crossed,641,146,0
+NY,New York,crossed,5505,763,0
+OH,Ohio,crossed,1952,437,0
+OK,Oklahoma,crossed,387,200,1
+OR,Oregon,adjacent,1678,344,0
+PA,Pennsylvania,crossed,2089,437,0
+SD,South Dakota,adjacent,118,49,0
+TN,Tennessee,adjacent,1178,254,0
+TX,Texas,crossed,3872,926,0
+UT,Utah,crossed,1044,210,0
+VA,Virginia,adjacent,1861,371,1
+VT,Vermont,adjacent,551,112,0
+WI,Wisconsin,adjacent,911,265,0
+WV,West Virginia,crossed,182,59,0
+WY,Wyoming,adjacent,128,49,0

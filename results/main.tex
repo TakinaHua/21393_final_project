@@ -1,0 +1,815 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{pdflscape}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{hyperref}
+
+
+\title{Electric Vehicle Route Optimization and Charging Station Placement\\\large Battery-Aware Minimum-Time Routing}
+\author{}
+\date{}
+
+
+% Overleaf entry point. Build from this folder; figures use relative assets/ paths.
+\begin{document}
+\maketitle
+{\small\tableofcontents}
+\newpage
+\section{Introduction and Scope}
+
+\subsection{Background}
+The fastest driving route need not give the shortest trip for an electric vehicle. A detour to a faster charger may save time. Route planning must therefore consider both road travel and charging, while station placement determines where charging is available.
+
+\subsection{Problem Description}
+We study two related optimization problems. First, given a directed road network, existing charging stations, and an origin--destination pair, we choose a route and partial charging amounts that minimize driving plus charging time. The vehicle must retain at least $10\%$ of usable battery capacity throughout the trip. Repeated visits are allowed when a charging detour requires returning to a road junction.
+
+Second, we select one or two new stations from eligible city sites using exhaustive evaluation of eligible single sites and unordered pairs. The objective is to minimize weighted average optimal trip time across origin--destination pairs. Each trip uses the same battery-constrained routing model on the network with the selected stations.
+
+\subsection{Project Objectives}
+The project addresses minimum-time routing and the placement of one or two new
+charging stations. Sections 2--3 define both problems, and
+Section~\ref{sec:proposed-algorithms} develops the routing solver used to evaluate
+trips. The experimental study has two settings: synthetic networks and
+a sampled Los Angeles--New York location network. The completed experiments
+cover synthetic routing and this observed corridor; their setup and results are
+reported in Sections~\ref{sec:datasets}--\ref{sec:real-world-design} and
+Sections~\ref{sec:example-result}--\ref{sec:real-world-results}. Station-placement
+evaluation remains reserved in Section~\ref{sec:placement-design}. Road preprocessing and scaling measurements in
+Section~\ref{sec:scaling-results} support the routing implementation.
+
+\newpage
+\section{Model Definitions and Assumptions}
+% Included: sections/02-01-road-network
+\subsection{Road Network and Graph Representation}
+\label{sec:road-network}
+
+We model the road network as a finite directed graph $G=(V,E)$, with distinct origin and destination $s,d\in V$. Vertices represent cities, road junctions, existing chargers, or candidate station sites; edges represent directed road segments. Non-charging vertices remain traversable, and intermediate charging opportunities and station access must be represented explicitly.
+
+Each edge $(i,j)\in E$ has road distance $\ell_{ij}>0$ (km), driving time $t_{ij}>0$ (minutes), and energy requirement $e_{ij}$ (kWh). Driving times are inputs; energy requirements follow the vehicle model below.
+
+% Included: sections/02-02-battery-specifications
+\subsection{Vehicle Battery Specifications}
+\label{sec:battery-specifications}
+
+Let $B$ be usable battery capacity (kWh), $B_0$ initial energy (kWh), and $B_{\min}=0.1B$ the minimum reserve. Battery energy must remain between $B_{\min}$ and $B$, including initially: $B_{\min}\leq B_0\leq B$. Energy supplied before the trip to establish $B_0$ is excluded from trip time; any additional charging at the origin is counted.
+
+The \emph{state of charge} (SOC) is the fraction of usable battery capacity
+currently stored: $\mathrm{SOC}=b/B$ for stored energy $b$. For example,
+$80\%$ SOC corresponds to 60 kWh in the modeled 75 kWh battery.
+
+For a constant consumption rate $\rho>0$ (kWh/km), edge energy is
+\[
+    e_{ij}=\rho\ell_{ij}, \qquad (i,j)\in E
+\]
+
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Shared Model 3 scenario. Reserve and numerical grid are experiment policies.}
+\label{tab:model3-scenario}
+\begin{tabular}{lr}
+\toprule
+Parameter & Value \\
+\midrule
+Reference vehicle & 2024 Tesla Model 3 Long Range AWD \\
+Usable battery estimate & 75 kWh \\
+Consumption proxy & 0.161557 kWh/km \\
+Reserve & 10\% (7.5 kWh) \\
+Default initial SOC & 100\% \\
+Alternative initial SOC & 80\% \\
+Vehicle peak power cap & 250 kW \\
+Battery grid & 0.25 kWh \\
+Charging objective & Constant power; no taper or stop setup fee \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+The 75 kWh usable capacity is an estimate, and the 250 kW vehicle power cap is
+an adopted scenario value. The consumption proxy converts the EPA combined
+rating of 26 kWh per 100 miles for the 2024 Model 3 Long Range AWD using
+1.609344 km per mile.\footnote{U.S. Department of Energy and EPA, vehicle fuel-economy entry: \url{https://www.fueleconomy.gov/feg/noframes/47908.shtml}.}
+This recharge-energy rating is used as a conservative average battery-draw
+proxy, rather than a calibrated highway consumption model. Charging taper and
+stop-setup fees are excluded. Effective station power is the lesser of its
+rating and the adopted vehicle cap.
+
+% Included: sections/02-03-charging-stations
+\subsection{Charging Stations and Candidate Sites}
+\label{sec:charging-stations}
+
+Let $C\subseteq V$ be the existing compatible charging stations and $K\subseteq V\setminus C$ the distinct eligible city sites for new stations. Each site $i\in C\cup K$ has one charging option with constant effective power $p_i>0$ (kW) received by the battery. Candidate vertices and their access roads are part of the network before station selection.
+
+% Included: sections/02-05-assumptions
+\subsection{Model Assumptions}
+\label{sec:model-assumptions}
+
+\begin{enumerate}
+    \item Each trip involves one vehicle; intermediate visits are optional, and locations may be revisited.
+    \item Travel times, energy requirements, and compatible charger availability are fixed during each trip.
+    \item Continuous partial charging is available only at existing or selected new stations.
+    \item Trip time includes driving and charging only. Trips are evaluated independently, without queues or shared charger-capacity constraints.
+    \item A specified number $h\in\{1,2\}$ of distinct candidate stations is selected. Unselected candidates remain traversable but provide no charging; existing stations remain available.
+\end{enumerate}
+
+The model omits speed-, terrain-, weather-, and auxiliary-load effects on energy use, regenerative braking, charging tapering, outages, and non-charging stop durations. The reserve guarantees feasibility only for the specified inputs, not protection against estimation error.
+
+\newpage
+\section{Mathematical Formulation}
+% Included: sections/03-01-notation
+\label{sec:notation}
+Table~\ref{tab:model-notation} collects the notation used in both problems. All travel and charging times are measured in minutes.
+
+\begin{table}[H]
+\centering
+\caption{Notation for routing and station placement.}
+\label{tab:model-notation}
+\small
+\begin{tabular}{lp{10.4cm}}
+\toprule
+Symbol & Definition \\
+\midrule
+$G=(V,E)$ & Directed network of locations and road segments \\
+$s,d$ & Distinct origin and destination \\
+$C,K$ & Existing compatible stations and eligible candidate city sites, with $C\cap K=\varnothing$ \\
+$A$ & Available stations in a routing calculation \\
+$\ell_{ij},t_{ij},e_{ij}$ & Edge distance (km), driving time (min), and energy (kWh) \\
+$B,B_0,B_{\min}$ & Battery capacity, initial energy, and reserve $B_{\min}=0.1B$ (kWh) \\
+$\rho,p_i$ & Consumption rate (kWh/km) and effective charging power at site $i$ (kW) \\
+$\Delta,\widehat e_{ij}$ & Chosen energy-grid spacing and upward-rounded road consumption (kWh) \\
+$P=(i_0,\ldots,i_m)$ & Route with $m$ directed edges, indexed by visit $k$ \\
+$b_k,q_k$ & Arrival energy and energy charged before departure at visit $k$ (kWh) \\
+$S,h$ & Selected new station sites $S\subseteq K$ and required count $h\in\{1,2\}$ \\
+$\mathcal R,\omega_r$ & Demand pairs $r=(s_r,d_r)$ and fixed weights $\omega_r\geq0$ \\
+$\mathcal R_+,W$ & Positive-weight pairs and total weight $W=\sum_{r\in\mathcal R}\omega_r>0$ \\
+$B_0^{(r)}$ & Given initial energy for demand pair $r$ (kWh) \\
+$\mathcal F_{sd}(A;B_0)$ & Feasible route, charging, and battery triples for the given inputs \\
+$T^*_{sd}(A;B_0)$ & Minimum feasible driving-plus-charging time for one trip \\
+$J(S),S_h^*$ & Weighted average optimal trip time and an optimal selection of $h$ sites \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Included: sections/03-02-objective
+\subsection{Problem 1: Minimum-Time EV Routing}
+\label{sec:routing-problem}
+\label{sec:objective}
+\label{sec:route-constraints}
+\label{sec:battery-constraints}
+\label{sec:reserve}
+\label{sec:charging-time}
+
+For given endpoints $s,d$, initial energy $B_0$, and available stations $A$, the routing formulation is
+\[
+\begin{aligned}
+T^*_{sd}(A;B_0)=\min_{P,q,b}\quad
+ &\sum_{k=0}^{m-1}t_{i_k i_{k+1}}
+   +\sum_{\substack{0\leq k<m\\i_k\in A}}\frac{60q_k}{p_{i_k}} \\
+\text{subject to}\quad
+ &m\in\mathbb Z_{\geq1},\qquad i_0=s,\quad i_m=d \\
+ &(i_k,i_{k+1})\in E, &&k=0,\ldots,m-1 \\
+ &i_k\neq d, &&k=0,\ldots,m-1 \\
+ &b_0=B_0 \\
+ &b_{k+1}=b_k+q_k-e_{i_k i_{k+1}}, &&k=0,\ldots,m-1 \\
+ &B_{\min}\leq b_k\leq B, &&k=0,\ldots,m \\
+ &0\leq q_k\leq B-b_k, &&k=0,\ldots,m-1 \\
+ &q_k=0, &&k<m\text{ with }i_k\notin A
+\end{aligned}
+\]
+
+The objective adds driving time and charging time; $60q_k/p_{i_k}$ converts charging hours to minutes. For the existing network, $A=C$. Charging is continuous and optional, including at the origin when a station is available.
+
+The first three constraints define a directed walk ending at the first arrival at $d$. Other locations may repeat to permit charging detours. The remaining constraints enforce initial energy, energy conservation, battery capacity, the reserve, and station-only charging. Since energy decreases during driving and increases during charging, these bounds maintain the reserve throughout the trip. No charging variable is needed at the destination.
+
+Denote the feasible triples $(P,q,b)$ by $\mathcal F_{sd}(A;B_0)$. If this set is empty, define $T^*_{sd}(A;B_0)=+\infty$. The formulation permits variable-length walks; it is not a fixed-size linear or mixed-integer program.
+
+% Included: sections/03-07-two-station-placement
+\subsection{Problem 2: Optimal Charging-Station Locations}
+\label{sec:placement}
+
+For a specified station count $h\in\{1,2\}$, select locations using
+\[
+\begin{aligned}
+ S_h^*\in\operatorname*{arg\,min}_{S}\quad
+ &J(S):=\frac{1}{W}\sum_{r\in\mathcal R_+}
+     \omega_r T^*_{s_r d_r}(C\cup S;B_0^{(r)}) \\
+ \text{subject to}\quad
+ &S\subseteq K,\qquad |S|=h \\
+ &\mathcal F_{s_r d_r}(C\cup S;B_0^{(r)})\neq\varnothing,
+     \qquad r\in\mathcal R_+
+\end{aligned}
+\]
+
+Here $K$ contains all eligible city sites in the study network without an existing station; each candidate has a specified physical location, road access, and charging power. Selection enables charging at those sites without changing the roads. All trips share $S$, while each has its own route, charge amounts, and initial energy. Vehicle parameters $B$ and $\rho$ remain common. Demand pairs, weights, and initial energies are fixed inputs, with $B_{\min}\leq B_0^{(r)}\leq B$.
+
+The $\arg\min$ returns station locations attaining the lowest weighted average optimal trip time. Each inner value is obtained from Problem 1 using $A=C\cup S$. A single demand pair is a special case. The last constraint retains the provisional policy that every positive-weight pair must have a feasible route; this policy still requires confirmation. Zero-weight pairs are excluded from the sum. If $|K|<h$ or no selection meets the coverage constraint, the placement problem is infeasible.
+
+\paragraph{Evaluation and comparison.}
+For $h=1$, evaluate every eligible city. For $h=2$, evaluate every unordered pair of distinct eligible cities. For each selection, enable its chargers and use the battery-aware routing method to evaluate the inner trip times. A routing-preserving reduced graph may be reused where appropriate. The routing implementation is specified in Section~\ref{sec:proposed-algorithms}; exhaustive selection is globally optimal over $K$ only when the inner times are solved exactly and any reduction preserves the routing problem.
+
+The initial study uses exhaustive single-site and pair evaluation. A comparison with sequential one-at-a-time placement is deferred.
+
+\newpage
+
+\section{Solution Method for Minimum-Time EV Routing}
+\label{sec:proposed-algorithms}
+\subsection{The location--battery graph and Dijkstra}
+\label{sec:battery-states}
+\label{sec:battery-dijkstra}
+First define an explicit graph: for every road location, create one vertex for
+each allowed battery level. Its edges represent driving or charging actions,
+and their weights are elapsed minutes. Ordinary Dijkstra on this graph finds
+the fastest feasible trip for the chosen energy grid.
+
+The continuous charging amounts in Section~\ref{sec:routing-problem} are
+approximated computationally by a chosen energy spacing $\Delta>0$ (kWh).
+The allowed battery levels are $B_{\min},B_{\min}+\Delta,\ldots,B$; capacity,
+reserve and initial energy are aligned with this grid. Here $\Delta=0.25$ kWh,
+giving 271 allowed energy levels at each location. The spacing controls battery
+resolution, while time is still measured in minutes.
+
+A state $(i,b)$ records location and a grid-aligned battery energy. A charging action at station $i$ changes $b$ to $b+\Delta$ and
+costs $60\Delta/p_i$ minutes. A driving action on arc $a:i\to j$ changes $b$ to
+$b-\widehat e_a$, costs $t_a$, and is available only if the arrival retains the
+reserve. Dijkstra generates these actions when expanding a state. The first
+settled destination state minimizes trip time for the conservative grid model.
+No full location--battery adjacency is materialized; each query starts a fresh
+search with its own initial energy.
+
+Each physical road consumption is rounded upward once, before search or reduction:
+\[
+ \widehat e_{ij}=\Delta\left\lceil e_{ij}/\Delta\right\rceil.
+\]
+A shortcut sums these rounded physical consumptions. Rounding a shortcut's total
+instead would define a different grid problem and would invalidate a controlled
+comparison. Capacity, reserve, and initial energy align with the grid. The finite
+grid approximates the continuous problem in Section~\ref{sec:routing-problem}.
+To obtain an unrounded-energy replay, follow the selected roads using $e_{ij}$
+instead of $\widehat e_{ij}$. At a selected charging stop, add only enough energy
+to reach its planned grid departure energy, and skip charging if the actual
+arrival already meets that target. This produces a feasible continuous-charging
+plan under the stated model, but does not certify a continuous optimum.
+
+
+\paragraph{A small explicit example.}
+Figure~\ref{fig:battery-state-graph} illustrates a separate three-location
+teaching example. It uses capacity 4, reserve 1, initial energy 3 and energy
+step 1 in illustrative units, rather than the Model 3 parameters. Only location
+B has a charger. Road A$\to$B consumes 2 units and takes 4 minutes; road
+B$\to$C consumes 1 unit and takes 3 minutes. Adding one unit at B takes 2 minutes.
+The route $A_3\to B_1\to B_2\to C_1$ therefore takes $4+2+3=9$ minutes.
+Driving edges go down in energy, and charging edges go up. There is no
+$A_2\to B_0$ edge, since arrival below the reserve is forbidden.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/battery_state_graph.png}
+\caption{A road graph and its explicit location--battery graph. A subscript is stored energy. Blue edges drive, gold edges charge, and red edges form the fastest feasible state path. Every C state ends the trip. The vertical axis is battery energy, not time; edge weights are minutes.}
+\label{fig:battery-state-graph}
+\end{figure}
+
+\paragraph{Implementing the same graph implicitly.}
+Our implementation generates outgoing edges when a state is expanded instead
+of building all state vertices and edges before the query. For example,
+expanding $(A,3)$ produces $(B,1)$; expanding $(B,1)$ produces the charging
+successor $(B,2)$. Dijkstra also explores competing actions, including further
+charging. Distances and predecessor links are stored for discovered states.
+The state definition, action costs and shortest-path answer are identical for
+explicit and implicit construction on the same grid.
+
+The explicit graph is useful for explanation and small inspectable instances.
+Implicit construction avoids full adjacency storage and construction of
+unvisited regions. It is our implementation choice, rather than a different
+routing model or a guarantee of lower runtime for every workload. A small fixed
+explicit graph can also be reused across queries.
+
+\paragraph{Pseudocode.}
+Algorithm~\ref{alg:implicit-dijkstra} applies to original roads or reduced arcs.
+Here $A$ is the available station set and $p_i$ is effective constant charging
+power. Each arc identifier $a$ stores its original road sequence. The function
+$\operatorname{Outgoing}(i)$ supplies the query-valid alternatives from $i$;
+for reusable reduction, this includes the endpoint lookups described in
+Section~\ref{sec:universal-reduction}.
+
+\begin{algorithm}[H]
+\caption{Implicit battery-aware Dijkstra}
+\label{alg:implicit-dijkstra}
+\begin{algorithmic}[1]
+\Require Origin $s$, destination $d$, initial energy $B_0$, capacity $B$, reserve $B_{\min}$, step $\Delta$
+\State $D\gets$ empty distance map with default $+\infty$; $\pi\gets$ empty predecessor map
+\State $x_0\gets(s,B_0)$; $D[x_0]\gets0$; $Q\gets$ min-priority queue containing $(0,x_0)$
+\While{$Q\ne\varnothing$}
+    \State $(\tau,x=(i,b))\gets\Call{ExtractMin}{Q}$
+    \If{$\tau>D[x]$}
+        \State \textbf{continue} \Comment{Discard an outdated queue entry}
+    \EndIf
+    \If{$i=d$}
+        \State \Return $\big(\tau,\Call{TraceBack}{\pi,x}\big)$
+    \EndIf
+    \State $\mathcal U\gets$ empty action list
+    \If{$i\in A$ and $b+\Delta\le B$}
+        \State Add $\big((i,b+\Delta),60\Delta/p_i,\mathrm{charge}(i,\Delta)\big)$ to $\mathcal U$
+    \EndIf
+    \For{each arc $a:i\to j$ in $\operatorname{Outgoing}(i)$}
+        \If{$b-\widehat e_a\ge B_{\min}$}
+            \State Add $\big((j,b-\widehat e_a),t_a,a\big)$ to $\mathcal U$
+        \EndIf
+    \EndFor
+    \For{each successor, cost and action $(y,w,\alpha)$ in $\mathcal U$}
+        \If{$D[x]+w<D[y]$}
+            \State $D[y]\gets D[x]+w$; $\pi[y]\gets(x,\alpha)$
+            \State Insert $(D[y],y)$ into $Q$
+        \EndIf
+    \EndFor
+\EndWhile
+\State \Return infeasible
+\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Why ordinary Dijkstra applies.}
+Dijkstra runs on location--battery states, rather than keeping only one label
+per road location. Arrivals at the same location with different battery energies
+are different vertices: they can have different feasible continuations. Under
+our fixed-input model, the current state determines every available action and
+its cost. Charging and driving costs are positive, and a state walk's total
+weight is exactly driving plus charging time. The finite grid therefore defines
+an ordinary shortest-path problem with nonnegative edge weights. Dijkstra's
+settling property applies, so the first destination state removed with its
+current best label minimizes trip time over all feasible arrival energies.
+
+Road reduction does not change this requirement: a shortcut's time is a sum of
+positive road times, and its summed energy determines whether its driving action
+is feasible. Parallel alternatives are simply separate outgoing arcs. Generating
+successors on demand evaluates the same state-graph edges that a stored graph
+would contain. Together with the reduction's preservation of the grid routing
+problem, this justifies using the same Dijkstra search before and after reduction.
+The guarantee is for the chosen energy grid, rather than an exact solution of
+continuous charging.
+
+\subsection{Optional preprocessing for repeated route queries}
+\label{sec:graph-reduction}
+\label{sec:universal-reduction}
+For a one-off trip, our default is to run the implicit search directly on the
+road network. For repeated trips on a fixed map, a reduced network can be
+prepared once and reused. Replace paths with no internal charging opportunity
+by arcs carrying their summed time and grid energy. Between the same endpoints,
+keep alternatives unless another has no greater time and energy, with a strict
+improvement in at least one; equal alternatives may be merged. Discard a leg only
+if its energy exceeds $B-B_{\min}$, and store its road sequence for reconstruction.
+The reusable preprocessing searches from every physical node, stopping at
+chargers and caching intermediate non-charging endpoints. At query time,
+lookups provide origin access, destination exits and direct no-charge paths in
+addition to the arcs between chargers.
+
+This preprocessing supports the same fastest-route algorithm; it is not a
+separate routing objective. Reuse is worthwhile when query savings repay setup
+and storage costs. It is an available implementation option, rather than the
+main result of this project. Section~\ref{sec:scaling-results} reports the
+measured query and batch times, including preprocessing costs, without implying
+that reduction is always faster.
+
+\paragraph{Computational scope.}
+With $n$ locations, $M$ road alternatives and at most $L$ battery levels per
+location, a binary-heap Dijkstra implementation has the bound
+$O((n+M)L\log(nL))$ under the stated action rules. Implicit search stores discovered states. Optional preprocessing can
+increase arc counts and endpoint-cache storage; finer battery grids can also
+increase computation. These costs affect implementation, while the routing
+objective remains minimum driving-plus-charging time.
+
+\section{Experimental Design}
+\label{sec:experiments}
+The completed routing study uses synthetic networks and an observed sampled
+Los Angeles--New York corridor. The two experiments use the same Model 3
+parameters and implicit state search, with different sources of driving legs.
+Station-placement evaluation remains to be completed.
+
+\subsection{Experiment 1: Synthetic networks}
+\label{sec:datasets}
+The fixed example below illustrates the route and charging plan reported in
+Section~\ref{sec:example-result}. The random networks provide the measured
+scalability comparison in Section~\ref{sec:scaling-results}.
+
+\paragraph{Eight-location test network.}
+The first routing example uses the directed graph in
+Figure~\ref{fig:example-network}, with
+\[
+ V=\{s,a,b,c,e,f,g,d\},\qquad C=\{a,b,e,f\}.
+\]
+Only $a,b,e,f$ provide charging, at effective powers 50, 100, 150 and 75 kW,
+respectively; $s,c,g,d$ do not. The trip starts at $s$, ends at $d$, and begins
+with $B_0=B=75$ kWh. The reserve is 7.5 kWh. All 24 directed roads are specified
+in Table~\ref{tab:example-roads}; there are no other roads. For the listed distance
+$\ell_{ij}$ and directional speed $v_{ij}$, use
+\[
+ t_{ij}=\frac{60\ell_{ij}}{v_{ij}},\qquad
+ e_{ij}=\rho\ell_{ij},\qquad
+ \rho=\frac{26}{100(1.609344)}\ \text{kWh/km}.
+\]
+Opposite directions share distance but can have different driving times. The
+solver rounds each physical road's energy upward using $\Delta=0.25$ kWh, as
+specified in Section~\ref{sec:battery-states}. This example tests routing with
+existing chargers; no candidate station sites or demand weights are assigned.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[>=stealth,scale=0.98,
+ vertex/.style={circle,draw,minimum size=7mm},
+ roadlabel/.style={fill=white,inner sep=1pt,font=\scriptsize}]
+\node[vertex] (s) at (0,0) {$s$};
+\node[vertex,double] (a) at (2,1) {$a$};
+\node[vertex,double] (b) at (2,-1) {$b$};
+\node[vertex] (c) at (4,1) {$c$};
+\node[vertex,double] (e) at (4,-1) {$e$};
+\node[vertex,double] (f) at (6,1) {$f$};
+\node[vertex] (g) at (6,-1) {$g$};
+\node[vertex] (d) at (8,0) {$d$};
+\draw[<->] (s) -- node[roadlabel,above] {70} (a);
+\draw[<->] (s) -- node[roadlabel,above] {100} (b);
+\draw[<->] (a) -- node[roadlabel,right] {70} (b);
+\draw[<->] (a) -- node[roadlabel,above] {90} (c);
+\draw[<->] (b) -- node[roadlabel,above] {80} (e);
+\draw[<->] (c) -- node[roadlabel,right] {110} (e);
+\draw[<->] (c) -- node[roadlabel,above] {110} (f);
+\draw[<->] (e) -- node[roadlabel,above] {120} (f);
+\draw[<->] (e) -- node[roadlabel,above] {90} (g);
+\draw[<->] (f) -- node[roadlabel,right] {80} (g);
+\draw[<->] (f) -- node[roadlabel,above] {120} (d);
+\draw[<->] (g) -- node[roadlabel,above] {110} (d);
+\end{tikzpicture}
+\caption{Complete eight-location test network. Double circles mark chargers. Each line represents two directed roads; labels are distances in km, and directional speeds are given in Table~\ref{tab:example-roads}. This is the input network for the routing result in Section~\ref{sec:example-result}.}
+\label{fig:example-network}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Complete road data for the eight-location example. Each row specifies both $u\to v$ and $v\to u$. Speeds are in km/h; distance is in km. Driving time and energy follow the formulas above.}
+\label{tab:example-roads}
+\begin{tabular}{ccrrr}
+\toprule
+$u$ & $v$ & Distance & Speed $u\to v$ & Speed $v\to u$ \\
+\midrule
+$s$ & $a$ & 70 & 60 & 100 \\
+$s$ & $b$ & 100 & 60 & 80 \\
+$a$ & $b$ & 70 & 80 & 80 \\
+$a$ & $c$ & 90 & 60 & 80 \\
+$b$ & $e$ & 80 & 60 & 80 \\
+$c$ & $e$ & 110 & 80 & 80 \\
+$c$ & $f$ & 110 & 60 & 60 \\
+$e$ & $f$ & 120 & 100 & 100 \\
+$e$ & $g$ & 90 & 60 & 60 \\
+$f$ & $g$ & 80 & 100 & 60 \\
+$f$ & $d$ & 120 & 100 & 80 \\
+$g$ & $d$ & 110 & 60 & 80 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Random networks for scalability.}
+
+For a random graph, label physical nodes $0,\ldots,N-1$. Connect each node
+$i>0$ to one uniformly chosen earlier node, and add both road directions. Add
+independent extra undirected links with probability
+$\min\{1,\bar d/(N-1)\}$, where $N$ is physical node count and $\bar d$ is the
+configured expected extra degree; duplicate links are merged and each extra
+link contributes both road directions. Expected directed out-degree is roughly
+$2+\bar d$. Distances are drawn uniformly from 70, 80, $\ldots$, 120 km and
+directional speeds uniformly from 60, 80 and 100 km/h. Opposite directions share distance but may differ
+in speed. Distances are sampled rather than inferred from coordinates.
+Station ratings are drawn uniformly from 50, 75, 100, 150 and 250 kW. Each node
+receives a charger independently with probability $\alpha$. Separate random streams keep
+roads, speeds and potential powers fixed when only charger probability changes;
+charger masks are nested. Physical connectivity does not ensure EV feasibility.
+
+The saved run uses physical sizes 64, 256, 1,024; charger probabilities 25\%, 50\%, 75\%; expected extra degree 2; seeds 21393, 21394; 32 distinct endpoint/SOC queries per map; and 2 timing repetitions. Each query has distinct origin and destination nodes;
+initial SOC alternates between 100\% and 80\%. These queries measure routing
+runtime and do not define placement demand weights.
+
+
+These completed synthetic runs supply the query and batch timings in
+Table~\ref{tab:universal-timing} and the scaling curves in
+Figure~\ref{fig:routing-scaling}, discussed in Section~\ref{sec:scaling-results}.
+Code and supporting materials for the experiments will be uploaded to the
+project repository.\footnote{Project repository: \url{https://github.com/haochen-y/21393_final_project}.}
+
+
+\subsection{Experiment 2: Los Angeles--New York corridor}
+\label{sec:real-world-design}
+The completed case study runs from downtown Los Angeles to downtown New York
+City. Representative endpoint coordinates (latitude, longitude in degrees) are
+\[
+ s=(34.0522,-118.2437),\qquad d=(40.7128,-74.0060).
+\]
+The vehicle
+starts with 75 kWh, keeps the same 7.5 kWh reserve, and uses the 0.25 kWh grid
+and constant effective charging powers defined earlier.
+
+\paragraph{Observed stations and sampling.}
+The source collection contains 68,295 public operational AFDC station records
+in a 36-state study area formed from the straight LA--New York corridor, an
+OSRM driving corridor, and one layer of neighboring states. The routing sample
+uses only records with positive reported native-Tesla DC connector ports and
+known connector-specific power of at least 50 kW. The snapshot filters require
+unrestricted, verified access and explicit 24-hour opening notes; no CCS
+adapter is assumed.\footnote{Station source: AFDC API, \url{https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/}. Public/operational status is a snapshot observation, not live charger availability.}
+Of 582 eligible existing stations within approximately 30 km of the saved
+OSRM corridor, 80 are selected deterministically using approximately 60 km
+anchors, proximity, charging power and a small set of alternatives. This is
+sampling of existing infrastructure, not the new-station selection in
+Problem~\ref{sec:placement}.
+
+\paragraph{Observed directed driving legs.}
+OSRM provides road distances and driving times between the selected locations,
+using OpenStreetMap roads.\footnote{OSRM API: \url{https://project-osrm.org/docs/v26.6.1/http/}; road attribution: \url{https://www.openstreetmap.org/copyright}.}
+Locations whose road snap exceeds 100 m are excluded. One optional tourist
+location fails that check, leaving 92 location nodes: 80 chargers and 12
+non-charging locations, including LA, New York and 10 optional city/tourist
+stops. Optional stops need not be visited. Each observed directed leg uses its
+returned distance and duration; energy is $\rho$ times that road distance.
+There are 8,372 directed legs, of which 1,422 remain within the 67.5 kWh
+full-charge grid budget. Table~\ref{tab:la-ny-network} summarizes the input.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Size of the sampled LA--New York location network. A retained leg must fit the 67.5 kWh full-charge budget after upward rounding.}
+\label{tab:la-ny-network}
+\begin{tabular}{lr}
+\toprule
+Network input & Count \\
+\midrule
+Eligible existing corridor chargers & 582 \\
+Sampled chargers & 80 \\
+Non-charging locations (including endpoints) & 12 \\
+Total location nodes & 92 \\
+Observed directed driving legs & 8,372 \\
+Legs within the full-charge grid budget & 1,422 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Routing scope.}
+The implicit solver runs directly on this sampled location graph, without
+road reduction for the query. Each supplied OSRM leg is a selected driving
+route traversed without internal charging. Additional chargers and road
+alternatives are outside that leg unless represented through selected endpoints.
+Thus this is a restricted observed-leg model, rather than a lossless reduction
+of the full US road network. Access beyond the snapped road point, traffic,
+charging taper, queues and per-stop setup time are omitted. The grid optimum in Section~\ref{sec:real-world-results} is restricted to this
+sampled network. The unrounded replay remains a feasible plan, rather than a
+certified continuous optimum.
+
+\subsection{Station-placement evaluation (planned)}
+\label{sec:placement-design}
+\emph{To be completed.} Specify eligible sites $K$, candidate powers, demand
+pairs and weights, initial energy for each trip, and the policy for infeasible
+trips. Evaluate eligible single sites and unordered pairs using
+Problem~\ref{sec:placement}, then compare weighted average trip time with the
+existing-station baseline on the same demand set. Report results in
+Section~\ref{sec:placement-results}; candidate and demand choices remain open.
+% TODO: Add confirmed placement inputs and evaluation scenarios here.
+
+
+\section{Results}
+\subsection{Fastest route and charging plan}
+\label{sec:example-result}
+For the eight-location network in Figure~\ref{fig:example-network} and Table~\ref{tab:example-roads}, the fastest grid route is $s\to b\to e\to f\to d$, covering 420 km. Implicit search returns 324.300 minutes on the 0.25 kWh grid. Unrounded-energy replay takes 324.232 minutes: 324.000 driving and 0.232 charging. Its final energy is 7.726 kWh. This result excludes taper and stop setup.
+On the grid, the four driving legs consume 16.25, 13.00, 19.50 and 19.50 kWh.
+The vehicle reaches $e$ with 45.75 kWh, adds 0.75 kWh in 0.300 minutes, and
+reaches $d$ with exactly the 7.50 kWh reserve. The unrounded replay reaches $e$
+with 45.920 kWh and needs only 0.580 kWh to reach the same 46.50 kWh departure
+target. The replay quantities below describe that feasible plan; the grid trip
+time is the value optimized by Dijkstra.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Grid-optimal trip time and feasible unrounded-energy replay for the eight-location network. Replay values use the same road sequence with adjusted charging.}
+\label{tab:routing-result}
+\begin{tabular}{lr}
+\toprule
+Metric & Value \\
+\midrule
+Distance & 420 km \\
+Grid-optimal trip & 324.300 min \\
+Feasible replay trip & 324.232 min \\
+Replay driving & 324.000 min \\
+Replay charging & 0.232 min \\
+Replay energy supplied & 0.580 kWh \\
+Replay final battery & 7.726 kWh \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Charging actions in the feasible replay. Passing another station does not require charging there.}
+\label{tab:charging-stops}
+\begin{tabular}{lrrrr}
+\toprule
+Station & Arrival (kWh) & Departure (kWh) & Added (kWh) & Charge (min) \\
+\midrule
+e & 45.920 & 46.500 & 0.580 & 0.232 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/fastest_route.png}
+\caption{The selected route on the eight-location network defined in Figure~\ref{fig:example-network}. Red arrows show the chosen driving sequence. The orange vertex is used for charging; pale orange vertices have chargers that are passed or bypassed without charging.}
+\end{figure}
+
+\subsection{Supporting scalability measurements}
+\label{sec:scaling-results}
+The following measurements report runtime on the random graphs defined in
+Section~\ref{sec:datasets}. ``Original'' means direct search on the physical roads;
+``reduced'' means search using the reusable no-charge path cache. Both use the
+same implicit solver, energy grid, endpoints and initial SOCs. Trip time is
+measured in minutes; the computational runtimes below are in milliseconds. Direct search
+is the default for an isolated trip; cached reduction is available for repeated
+trips when its overhead can be amortized. Both methods prepare physical road
+energies once. For the original method, batch time is road preparation plus the
+sum of its 32 query times. For the reduced method, batch time also includes the
+one-time path preprocessing. No shortest-path answers are cached.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Routing runtimes in milliseconds; $N$ is physical node count and $\alpha$ is charger probability. Each batch contains 32 queries. Query columns are medians across queries, seeds and repetitions; batch columns are medians of complete batch times. Ratio is the median of original/reduced batch time for paired trials. A ratio above one favors reduction.}
+\label{tab:universal-timing}
+\begin{tabular}{lrrrrrr}
+\toprule
+$N$ & $\alpha$ & Orig. query & Red. query & Orig. batch & Red. batch & Ratio \\
+\midrule
+64 & 25\% & 7.205 & 3.769 & 381.965 & 170.628 & 2.308 \\
+64 & 50\% & 9.774 & 8.430 & 534.722 & 371.345 & 1.385 \\
+64 & 75\% & 13.964 & 13.873 & 566.478 & 627.963 & 0.905 \\
+256 & 25\% & 70.060 & 25.342 & 2,461.742 & 1,198.479 & 2.137 \\
+256 & 50\% & 61.251 & 78.233 & 3,290.168 & 2,958.734 & 1.116 \\
+256 & 75\% & 109.620 & 103.946 & 3,980.048 & 4,125.846 & 0.968 \\
+1,024 & 25\% & 529.088 & 168.217 & 16,797.247 & 7,676.000 & 2.259 \\
+1,024 & 50\% & 605.961 & 510.428 & 21,011.634 & 18,640.725 & 1.146 \\
+1,024 & 75\% & 760.680 & 780.166 & 24,875.183 & 25,628.361 & 0.944 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Including all preprocessing, universal reduction improved the measured 32-query total in 6 of 9 size/probability settings. This is an implementation tradeoff, rather than a requirement for computing the fastest route.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/routing_scaling.png}
+\caption{Supporting query-time scaling across road-network sizes and charger probabilities. Both methods use the same implicit solver, grid and workload, and prepare roads once. Query times include endpoint lookups, search and reconstruction; batch totals in the table also include reduction. Graph generation, warm-up, plotting and validation are excluded. Values are medians across seeds and repetitions; ratios are medians of paired trial ratios.}
+\label{fig:routing-scaling}
+\end{figure}
+\subsection{Los Angeles--New York routing results}
+\label{sec:real-world-results}
+The minimum grid trip time is 3,190.547 minutes (53.176 hours). Following the
+same road sequence with unrounded energy and adjusted charging gives a
+feasible replay of 4,509.8 km and 53.169 hours: 50.501 hours driving plus
+2.668 hours charging. The plan makes 13 charging visits. Its minimum battery
+is 7.600 kWh, approximately 0.100 kWh above reserve, and its final battery is
+7.649 kWh. Table~\ref{tab:la-ny-results} reports the full summary.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{LA--New York routing results on the sampled network. Trip durations are converted from minutes to hours. Search time excludes data collection, road preparation, plotting and independent reference checks.}
+\label{tab:la-ny-results}
+\begin{tabular}{lr}
+\toprule
+Metric & Value \\
+\midrule
+Driving distance & 4,509.8 km \\
+Grid-optimal trip & 53.176 h \\
+Feasible replay trip & 53.169 h \\
+Replay driving & 50.501 h \\
+Replay charging & 2.668 h \\
+Charging visits & 13 \\
+Replay energy supplied & 661.233 kWh \\
+Minimum replay battery & 7.600 kWh \\
+Final replay battery & 7.649 kWh \\
+Implicit search (one run) & 101.517 ms \\
+Settled / discovered states & 24,250 / 24,726 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:la-ny-charging} gives the charging sequence and partial charge
+amounts. Most chosen stations supply an effective 250 kW; Brush, Colorado
+supplies 150 kW. The vehicle adds only 8.548 kWh there and continues to the
+faster North Platte charger, illustrating why the routing decision includes
+charging location and amount.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Charging plan for the feasible unrounded-energy replay. Arrival, departure and added energy are in kWh; the last column is charging minutes. Stop numbers match the route figure.}
+\label{tab:la-ny-charging}
+\begin{tabular}{lrrrrrr}
+\toprule
+Stop & City, state & kW & Arrival & Departure & Added & Min \\
+\midrule
+1 & Victorville, CA & 250 & 54.047 & 75.000 & 20.953 & 5.029 \\
+2 & Moapa, NV & 250 & 13.328 & 68.250 & 54.922 & 13.181 \\
+3 & Richfield, UT & 250 & 7.944 & 75.000 & 67.056 & 16.093 \\
+4 & Fruita, CO & 250 & 19.150 & 75.000 & 55.850 & 13.404 \\
+5 & Idaho Springs, CO & 250 & 17.346 & 75.000 & 57.654 & 13.837 \\
+6 & Brush, CO & 150 & 43.952 & 52.500 & 8.548 & 3.419 \\
+7 & North Platte, NE & 250 & 7.600 & 75.000 & 67.400 & 16.176 \\
+8 & Lincoln, NE & 250 & 17.885 & 75.000 & 57.115 & 13.708 \\
+9 & Grinnell, IA & 250 & 11.865 & 75.000 & 63.135 & 15.152 \\
+10 & Morris, IL & 250 & 13.309 & 75.000 & 61.691 & 14.806 \\
+11 & West Unity, OH & 250 & 16.433 & 75.000 & 58.567 & 14.056 \\
+12 & Girard, OH & 250 & 21.280 & 75.000 & 53.720 & 12.893 \\
+13 & Milton, PA & 250 & 16.378 & 51.000 & 34.622 & 8.309 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:la-ny-route} combines the road trace, selected stops, charging
+powers and battery profile. All 80 sampled chargers can lie on some feasible
+LA--New York trip under the grid model; the fastest plan selects 13, leaving
+67 feasible sampled alternatives. This does not mean that every alternative
+is reachable on the battery available at each departure. The 502 eligible
+stations omitted by sampling are not classified as infeasible.
+
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{assets/la_ny_chosen_route.png}
+\caption{Completed LA--New York routing experiment on the sampled network. The red road trace uses observed OSRM geometry. Numbered triangles mark the 13 chosen charging stops; hollow circles show 67 other sampled stations lying on some feasible trip, with color indicating the assumed constant power (taper excluded). Charging annotations and headline trip times describe the unrounded replay. The lower panel shows the planned grid battery, whose red dashed line is the 7.5 kWh reserve. Feasibility is network-specific and may require earlier charging; it does not imply immediate reachability from every departure. Roads: OSRM / \copyright\ OpenStreetMap contributors. Stations: AFDC.}
+\label{fig:la-ny-route}
+\end{figure}
+\end{landscape}
+
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{assets/la_ny_tapered_route.png}
+\caption{Optional taper sensitivity, using the same sampled network, vehicle and 0.25 kWh grid as Figure~\ref{fig:la-ny-route}. The illustrative vehicle power ceilings are 250, 150, 75 and 35 kW over SOC bands 0--50\%, 50--80\%, 80--90\% and 90--100\%, also capped by station rating. These assumed bands are not a measured Model 3 curve. Keeping the original charging plan under taper gives 5.95 h of charging and 56.45 h total. Re-optimizing gives 3.12 h charging, 50.79 h driving and 53.90 h total, with 18 charging visits and no full-charge departures, versus 13 visits and 53.17 h total under constant power. Taper changes the preferred stops and charge amounts, rather than merely adding time. Headline times describe feasible unrounded replays; the lower panel shows grid energy. Queues and stop-setup costs remain excluded. Roads: OSRM / \copyright\ OpenStreetMap contributors. Stations: AFDC.}
+\label{fig:la-ny-taper}
+\end{figure}
+\end{landscape}
+
+The notebook checks battery transitions, station-only compatible charging,
+reserve compliance, replay energy conservation and road geometry costs against
+the matrix observations. An independently materialized state graph gives the
+same grid optimum. These checks establish internal consistency of the sampled
+experiment. The replay is not a certified continuous optimum, and neither
+result claims a fastest nationwide EV itinerary or a measured travel time.
+
+\subsection{Station-placement results (to be added)}
+\label{sec:placement-results}
+\emph{Placeholder.} Insert the selected site or pair, the existing-station
+baseline and resulting weighted average trip times, and feasibility across the
+demand set. Use the confirmed scenarios in Section~\ref{sec:placement-design}.
+No station-placement result is claimed here.
+% TODO: Insert verified single-site and two-site placement results here.
+
+\section{Discussion}
+The routing method jointly selects roads and partial charging amounts to minimize
+trip time while respecting capacity and reserve. A driving route is evaluated
+with the charging needed along it; charging at every visited station or filling
+the battery at every stop is not required. The example produces both a road
+sequence and an explicit charging plan.
+
+The current model assumes fixed road inputs, constant effective charging power,
+average energy consumption and no queues. The energy grid is conservative, so its
+optimum and the feasible unrounded replay should be distinguished from the
+continuous optimum. Road reduction is an optional efficiency measure for repeated
+calls; it does not alter this objective or remove these modeling limitations.
+The LA--New York experiment applies the same state-search method to observed
+road costs and existing charging stations. Its partial charges and 13-stop plan
+show the method operating beyond the small synthetic example. However, the
+sampling and single-route-per-leg construction restrict which alternatives are
+compared; the result is not an optimum for the complete physical road network.
+The narrow minimum reserve margin is feasible for the specified deterministic
+inputs and does not represent protection against energy-estimation errors.
+Station-placement findings remain to be added in
+Section~\ref{sec:placement-results}, including effects on trip times and coverage.
+% TODO: Extend the discussion with station-placement findings.
+
+\section{Conclusion}
+We implement minimum-time EV routing with implicit battery-aware Dijkstra and
+recover the chosen roads and charging amounts. The synthetic examples and completed LA--New York corridor study demonstrate
+feasible routes and partial-charging plans under the specified Model 3 assumptions.
+Reusable road reduction and scaling experiments support the implementation.
+The LA--New York result is optimal on the sampled grid network; the remaining
+optimization task is evaluating new station locations.
+% TODO: Extend the conclusion with station-placement findings.
+
+\end{document}

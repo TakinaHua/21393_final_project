@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=NM%2CNV%2CNY%2COH%2COK%2COR&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:41.023386+00:00",
+  "sha256_uncompressed": "182ac32099a978d1278f0a9a46b2844cc47d3e2a034afeb8c7ec5ae2e89ce100",
+  "bytes_uncompressed": 36931399,
+  "cache_file": "raw/afdc_NM_NV_NY_OH_OK_OR_81716003b441.json.gz"
+}

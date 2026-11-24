@@ -1,0 +1,57 @@
+{
+  "scope": "Feasibility only in the selected observed leg network; no live availability or national-network optimality claim.",
+  "definitions": {
+    "reachable_station": "Can reach the station from LA with reserve, allowing earlier charging at selected chargers.",
+    "feasible_station": "Reachable before first arrival in NY and can subsequently reach NY, allowing partial/full charging at selected chargers.",
+    "next_leg_reachable": "One observed no-charge leg fits the planned departure battery and reserve.",
+    "feasible_next_choice": "Next leg is grid-reachable and a subsequent route to NY exists with selected charging.",
+    "replay_reachable": "Fits the higher-precision unrounded replay departure energy; may differ from grid reachability.",
+    "not_chosen": "Not selected by the optimal sampled-grid itinerary; does not imply infeasibility.",
+    "reserve_margin": "Arrival energy minus the minimum reserve. Negative values mean that candidate leg is infeasible at this departure."
+  },
+  "source_station_records": 68295,
+  "source_dc_fast_stations": 12590,
+  "eligible_corridor_candidates": 582,
+  "candidate_filter_exclusions": {
+    "no_reported_native_connector_dc_power": 64242,
+    "outside_sampled_corridor": 3271,
+    "hours_require_review": 198,
+    "restricted_or_unverified": 2
+  },
+  "eligible_corridor_stations_not_sampled": 502,
+  "pre_snap_selected_chargers": 80,
+  "removed_large_snap_count": 1,
+  "removed_large_snap_nodes": [
+    {
+      "id": "stop_066",
+      "name": "Liberty State Park visitor approach",
+      "city": "Liberty State Park visitor approach",
+      "state": "NJ",
+      "longitude": -74.0488,
+      "latitude": 40.7043,
+      "has_charger": false,
+      "power_kw": null,
+      "kind": "tourist_stop"
+    }
+  ],
+  "sampled_chargers": 80,
+  "sampled_noncharging_nodes": 12,
+  "reachable_sampled_chargers": 80,
+  "feasible_sampled_chargers": 80,
+  "chosen_charging_stations": 13,
+  "departures": 14,
+  "evaluated_next_leg_options": 1121,
+  "config_sha256": "fd36959647685f6bee29874e528a03e69ed8876954fd112d2e7d6361cdd9c17a",
+  "step_kwh": 0.25,
+  "minimum_replay_battery_kwh": 7.599891632864072,
+  "reserve_kwh": 7.5,
+  "minimum_replay_reserve_margin_kwh": 0.09989163286407177,
+  "final_replay_kwh": 7.649331653145637,
+  "reconstructed_replay_time_min": 3190.150221307436,
+  "notes": [
+    "Unsampled eligible stations lack collected road edges and are not classified as feasible or infeasible here.",
+    "Continuation feasibility does not rank alternative trip times; a reachable alternative can be slower.",
+    "Negative arrival energies are hypothetical diagnostics for unreachable choices, never a simulated drive.",
+    "Reachability may include backtracking and repeated visits, consistent with the solver model."
+  ]
+}

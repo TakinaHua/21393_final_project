@@ -1,0 +1,884 @@
+{
+  "line": [
+    [
+      -118.2437,
+      34.0522
+    ],
+    [
+      -74.006,
+      40.7128
+    ]
+  ],
+  "line_definition": "Straight in EPSG:4326 longitude/latitude; not great-circle or driving route",
+  "selection_definition": "Union of straight-line states and OSRM-route states, plus one hop of neighbors of each; neighbors are not expanded recursively",
+  "adjacency_definition": "Shared generalized boundary vertex, including point contacts and mapped water boundaries; DC included as state-equivalent if adjacent",
+  "route_intersection_definition": "Every saved route segment checked against polygon boundaries, plus vertex containment with holes; includes boundary-only contacts",
+  "boundary_source": {
+    "url": "https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/states-10m.json",
+    "retrieved_at_utc": "2026-11-23T20:01:35.034680+00:00",
+    "sha256_uncompressed": "d76b391ccfa8bff601d51e3e3da5d43a89fa46cd5caca72ce731b383be5596d0",
+    "bytes_uncompressed": 114554,
+    "cache_file": "raw/state_boundaries_7349d931435f.json.gz"
+  },
+  "osrm_route_source": {
+    "url": "https://router.project-osrm.org/route/v1/driving/-118.2437,34.0522;-74.006,40.7128?overview=full&geometries=geojson&steps=false&alternatives=false",
+    "retrieved_at_utc": "2026-11-23T20:03:12.433155+00:00",
+    "sha256_uncompressed": "64992c981134766545f1d592beb811ae1333c635d9720b1874cdeb3471b3a91f",
+    "bytes_uncompressed": 788856,
+    "cache_file": "raw/osrm_la_ny_route_3dbe0c92e0c3.json.gz"
+  },
+  "crossed_west_to_east": [
+    "CA",
+    "AZ",
+    "NM",
+    "TX",
+    "OK",
+    "KS",
+    "MO",
+    "IL",
+    "IN",
+    "KY",
+    "OH",
+    "WV",
+    "PA",
+    "NJ",
+    "NY"
+  ],
+  "osrm_route_states": [
+    "AZ",
+    "CA",
+    "CO",
+    "IA",
+    "IL",
+    "IN",
+    "NE",
+    "NJ",
+    "NV",
+    "NY",
+    "OH",
+    "PA",
+    "UT"
+  ],
+  "straight_line_area_states": [
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "MI",
+    "MO",
+    "NE",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "osrm_route_area_states": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "SD",
+    "UT",
+    "VT",
+    "WI",
+    "WV",
+    "WY"
+  ],
+  "added_by_osrm_route_area": [
+    "ID",
+    "MN",
+    "SD",
+    "WY"
+  ],
+  "states": [
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": false,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "TX",
+        "OK",
+        "MO"
+      ],
+      "adjacent_to_osrm_route": [],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "CA",
+        "NM"
+      ],
+      "adjacent_to_osrm_route": [
+        "CA",
+        "CO",
+        "NV",
+        "UT"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.08615468864598858,
+          0.207898159679726
+        ]
+      ]
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "AZ"
+      ],
+      "adjacent_to_osrm_route": [
+        "AZ",
+        "NV"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.0,
+          0.08615468864598859
+        ]
+      ]
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "selection": "crossed",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "AZ",
+        "NM",
+        "OK",
+        "KS"
+      ],
+      "adjacent_to_osrm_route": [
+        "AZ",
+        "NE",
+        "UT"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "NY"
+      ],
+      "adjacent_to_osrm_route": [
+        "NY"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "PA",
+        "NJ"
+      ],
+      "adjacent_to_osrm_route": [
+        "NJ",
+        "PA"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "selection": "crossed",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "MO",
+        "IL"
+      ],
+      "adjacent_to_osrm_route": [
+        "IL",
+        "NE"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": false,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": true,
+      "adjacent_to_crossed": [],
+      "adjacent_to_osrm_route": [
+        "NV",
+        "UT"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "MO",
+        "IN",
+        "KY"
+      ],
+      "adjacent_to_osrm_route": [
+        "IA",
+        "IN"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.6301762478729762,
+          0.6928063700595463
+        ]
+      ]
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "IL",
+        "KY",
+        "OH"
+      ],
+      "adjacent_to_osrm_route": [
+        "IL",
+        "OH"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.6928063700595463,
+          0.7544092020611498
+        ]
+      ]
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "OK",
+        "MO"
+      ],
+      "adjacent_to_osrm_route": [
+        "CO",
+        "NE"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.4423481384102549,
+          0.5341105624326825
+        ]
+      ]
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "MO",
+        "IL",
+        "IN",
+        "OH",
+        "WV"
+      ],
+      "adjacent_to_osrm_route": [
+        "IL",
+        "IN",
+        "OH"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.7544092020611498,
+          0.7586032584722183
+        ]
+      ]
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": false,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "TX"
+      ],
+      "adjacent_to_osrm_route": [],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "NY"
+      ],
+      "adjacent_to_osrm_route": [
+        "NY"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "WV",
+        "PA"
+      ],
+      "adjacent_to_osrm_route": [
+        "PA"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "IN",
+        "OH"
+      ],
+      "adjacent_to_osrm_route": [
+        "IN",
+        "OH"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": false,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": true,
+      "adjacent_to_crossed": [],
+      "adjacent_to_osrm_route": [
+        "IA"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "OK",
+        "KS",
+        "IL",
+        "KY"
+      ],
+      "adjacent_to_osrm_route": [
+        "IA",
+        "IL",
+        "NE"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.5341105624326825,
+          0.6301762478729762
+        ]
+      ]
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "selection": "crossed",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "KS",
+        "MO"
+      ],
+      "adjacent_to_osrm_route": [
+        "CO",
+        "IA"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "PA",
+        "NY"
+      ],
+      "adjacent_to_osrm_route": [
+        "NY",
+        "PA"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.9756908036802351,
+          0.9995971445314651
+        ]
+      ]
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "AZ",
+        "TX",
+        "OK"
+      ],
+      "adjacent_to_osrm_route": [
+        "AZ",
+        "CO",
+        "UT"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.207898159679726,
+          0.3436725740127857
+        ]
+      ]
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "selection": "crossed",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "CA",
+        "AZ"
+      ],
+      "adjacent_to_osrm_route": [
+        "AZ",
+        "CA",
+        "UT"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "PA",
+        "NJ"
+      ],
+      "adjacent_to_osrm_route": [
+        "NJ",
+        "PA"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.9995971445314651,
+          1.0
+        ]
+      ]
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "IN",
+        "KY",
+        "WV",
+        "PA"
+      ],
+      "adjacent_to_osrm_route": [
+        "IN",
+        "PA"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.7586032584722184,
+          0.8448888994665015
+        ]
+      ]
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "NM",
+        "TX",
+        "KS",
+        "MO"
+      ],
+      "adjacent_to_osrm_route": [
+        "CO"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.3675264608667887,
+          0.4423481384102549
+        ]
+      ]
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "CA"
+      ],
+      "adjacent_to_osrm_route": [
+        "CA",
+        "NV"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "OH",
+        "WV",
+        "NJ",
+        "NY"
+      ],
+      "adjacent_to_osrm_route": [
+        "NJ",
+        "NY",
+        "OH"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.8527337618819101,
+          0.9756908036802352
+        ]
+      ]
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": false,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": true,
+      "adjacent_to_crossed": [],
+      "adjacent_to_osrm_route": [
+        "IA",
+        "NE"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": false,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "MO",
+        "KY"
+      ],
+      "adjacent_to_osrm_route": [],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": false,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "NM",
+        "OK"
+      ],
+      "adjacent_to_osrm_route": [],
+      "line_parameter_intervals": [
+        [
+          0.3436725740127857,
+          0.36752646086678875
+        ]
+      ]
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "selection": "crossed",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": true,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "AZ",
+        "NM"
+      ],
+      "adjacent_to_osrm_route": [
+        "AZ",
+        "CO",
+        "NV"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": false,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "KY",
+        "WV"
+      ],
+      "adjacent_to_osrm_route": [],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "NY"
+      ],
+      "adjacent_to_osrm_route": [
+        "NY"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "IL"
+      ],
+      "adjacent_to_osrm_route": [
+        "IA",
+        "IL"
+      ],
+      "line_parameter_intervals": []
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "selection": "crossed",
+      "crossed_by_straight_line": true,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": true,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": false,
+      "adjacent_to_crossed": [
+        "KY",
+        "OH",
+        "PA"
+      ],
+      "adjacent_to_osrm_route": [
+        "OH",
+        "PA"
+      ],
+      "line_parameter_intervals": [
+        [
+          0.8448888994665015,
+          0.8527337618819101
+        ]
+      ]
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "selection": "adjacent",
+      "crossed_by_straight_line": false,
+      "touched_by_osrm_route": false,
+      "in_straight_line_area": false,
+      "in_osrm_route_area": true,
+      "added_by_osrm_route_area": true,
+      "adjacent_to_crossed": [],
+      "adjacent_to_osrm_route": [
+        "CO",
+        "NE",
+        "UT"
+      ],
+      "line_parameter_intervals": []
+    }
+  ]
+}

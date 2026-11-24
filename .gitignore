@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+results/*.pdf
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+
+# Large generated duplicate; CSV observations and compressed raw caches are tracked.
+data/la_ny/charging_stations.geojson

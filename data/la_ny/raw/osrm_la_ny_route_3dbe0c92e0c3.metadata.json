@@ -1,0 +1,7 @@
+{
+  "url": "https://router.project-osrm.org/route/v1/driving/-118.2437,34.0522;-74.006,40.7128?overview=full&geometries=geojson&steps=false&alternatives=false",
+  "retrieved_at_utc": "2026-11-23T20:03:12.433155+00:00",
+  "sha256_uncompressed": "64992c981134766545f1d592beb811ae1333c635d9720b1874cdeb3471b3a91f",
+  "bytes_uncompressed": 788856,
+  "cache_file": "raw/osrm_la_ny_route_3dbe0c92e0c3.json.gz"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://router.project-osrm.org/route/v1/driving/-78.399818,41.035563;-76.318189,41.027039?overview=full&geometries=geojson&steps=false&continue_straight=false",
+  "retrieved_at_utc": "2026-11-24T02:42:33.661316+00:00",
+  "sha256": "64b6a53519c9477c8834d8ad871107b4ebe3fc20660b670e88206a8cc5071c28",
+  "cache_file": "raw/chosen_route_d2dd76c5a6d5.json.gz"
+}

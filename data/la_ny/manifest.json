@@ -1,0 +1,333 @@
+{
+  "created_at_utc": "2026-11-23T20:09:29.727615+00:00",
+  "scope": "Data collection only; no EV optimization or feasibility claim",
+  "crossed_states_west_to_east": [
+    "CA",
+    "AZ",
+    "NM",
+    "TX",
+    "OK",
+    "KS",
+    "MO",
+    "IL",
+    "IN",
+    "KY",
+    "OH",
+    "WV",
+    "PA",
+    "NJ",
+    "NY"
+  ],
+  "selected_states": [
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VT",
+    "WI",
+    "WV",
+    "WY"
+  ],
+  "state_count_including_DC_if_selected": 36,
+  "station_count": 68295,
+  "dc_fast_station_count": 12590,
+  "dc_fast_stations_missing_reported_power": 41,
+  "invalid_station_coordinates": 0,
+  "stop_count": 73,
+  "stop_kinds": {
+    "endpoint": 2,
+    "city_center": 51,
+    "tourist_stop": 20
+  },
+  "directed_stop_pairs": 5256,
+  "unroutable_stop_pairs": 0,
+  "stops_needing_access_review": [
+    "Cadillac Ranch frontage road",
+    "Liberty State Park visitor approach",
+    "New River Gorge Canyon Rim visitor area"
+  ],
+  "la_ny_distance_km": 4495.9738,
+  "la_ny_driving_time_hours": 49.86375,
+  "osrm_route_states": [
+    "AZ",
+    "CA",
+    "CO",
+    "IA",
+    "IL",
+    "IN",
+    "NE",
+    "NJ",
+    "NV",
+    "NY",
+    "OH",
+    "PA",
+    "UT"
+  ],
+  "osrm_route_area_states": [
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "SD",
+    "UT",
+    "VT",
+    "WI",
+    "WV",
+    "WY"
+  ],
+  "straight_line_area_states": [
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "MI",
+    "MO",
+    "NE",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "states_added_for_osrm_route_neighbors": [
+    "ID",
+    "MN",
+    "SD",
+    "WY"
+  ],
+  "osrm_route_states_outside_selection": [],
+  "route_state_check": "All saved polyline segments checked against generalized state polygons; includes boundary contacts",
+  "sources": {
+    "stations": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/",
+    "boundaries": "https://github.com/topojson/us-atlas",
+    "boundary_original": "https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html",
+    "roads": "https://project-osrm.org/docs/v26.6.1/http/",
+    "osm_attribution": "https://www.openstreetmap.org/copyright"
+  },
+  "raw_observations": {
+    "boundary": {
+      "url": "https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/states-10m.json",
+      "retrieved_at_utc": "2026-11-23T20:01:35.034680+00:00",
+      "sha256_uncompressed": "d76b391ccfa8bff601d51e3e3da5d43a89fa46cd5caca72ce731b383be5596d0",
+      "bytes_uncompressed": 114554,
+      "cache_file": "raw/state_boundaries_7349d931435f.json.gz"
+    },
+    "afdc": [
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=AR%2CAZ%2CCA%2CCO%2CCT%2CDE&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:18.111094+00:00",
+        "sha256_uncompressed": "9f585fcaf012c64abb8684d55a154ac897dfe98fd515d1cad7ff194f16afec9a",
+        "bytes_uncompressed": 93632358,
+        "cache_file": "raw/afdc_AR_AZ_CA_CO_CT_DE_e0aed6c73769.json.gz",
+        "states": [
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DE"
+        ],
+        "total_results": 27534
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=IA%2CIL%2CIN%2CKS%2CKY%2CLA&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:22.664953+00:00",
+        "sha256_uncompressed": "d6ff0caedaf60a802302c607385830e1c957681f992cab2f4406bf32164ecb1e",
+        "bytes_uncompressed": 14782487,
+        "cache_file": "raw/afdc_IA_IL_IN_KS_KY_LA_f24e72b8263a.json.gz",
+        "states": [
+          "IA",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "LA"
+        ],
+        "total_results": 4449
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=MA%2CMD%2CMI%2CMO%2CNE%2CNJ&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:32.001642+00:00",
+        "sha256_uncompressed": "7058f79f9ad7e5f0a6918c5c8522ac693c3c6829a29c3faed2eac4467b51ded1",
+        "bytes_uncompressed": 39405811,
+        "cache_file": "raw/afdc_MA_MD_MI_MO_NE_NJ_822cd4d704dd.json.gz",
+        "states": [
+          "MA",
+          "MD",
+          "MI",
+          "MO",
+          "NE",
+          "NJ"
+        ],
+        "total_results": 12289
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=NM%2CNV%2CNY%2COH%2COK%2COR&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:41.023386+00:00",
+        "sha256_uncompressed": "182ac32099a978d1278f0a9a46b2844cc47d3e2a034afeb8c7ec5ae2e89ce100",
+        "bytes_uncompressed": 36931399,
+        "cache_file": "raw/afdc_NM_NV_NY_OH_OK_OR_81716003b441.json.gz",
+        "states": [
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR"
+        ],
+        "total_results": 10663
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=PA%2CTN%2CTX%2CUT%2CVA%2CVT&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:49.798119+00:00",
+        "sha256_uncompressed": "383c0f1f3c1b58e10c71f76accad6526b75ee28b826a51f794e374223b3f6fca",
+        "bytes_uncompressed": 35260346,
+        "cache_file": "raw/afdc_PA_TN_TX_UT_VA_VT_1d5e151e0de9.json.gz",
+        "states": [
+          "PA",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT"
+        ],
+        "total_results": 10595
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=WI%2CWV&status=E",
+        "retrieved_at_utc": "2026-11-23T20:02:52.730943+00:00",
+        "sha256_uncompressed": "edb1ac30a341c221d2e5f674f2299799c5fca9246215c3b47b996d1e1f25ca27",
+        "bytes_uncompressed": 3470369,
+        "cache_file": "raw/afdc_WI_WV_0fb8f839eb79.json.gz",
+        "states": [
+          "WI",
+          "WV"
+        ],
+        "total_results": 1093
+      },
+      {
+        "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=ID%2CMN%2CSD%2CWY&status=E",
+        "retrieved_at_utc": "2026-11-23T20:09:15.012542+00:00",
+        "sha256_uncompressed": "8558a69c69ba697c699b2074b22023c2720dedc34bdc83f5c6dc9d66f1e1104d",
+        "bytes_uncompressed": 5403335,
+        "cache_file": "raw/afdc_ID_MN_SD_WY_eb33183ad048.json.gz",
+        "states": [
+          "ID",
+          "MN",
+          "SD",
+          "WY"
+        ],
+        "total_results": 1672
+      }
+    ],
+    "osrm_tables": [
+      {
+        "url": "https://router.project-osrm.org/table/v1/driving/-118.243700,34.052200;-74.006000,40.712800;-112.074000,33.448400;-92.289600,34.746500;-104.990300,39.739200;-72.685100,41.763700;-75.546600,39.744700;-116.202300,43.615000;-87.629800,41.878100;-86.158100,39.768400;-93.625000,41.586800;-97.330100,37.687200;-85.758500,38.252700;-90.071500,29.951100;-76.612200,39.290400;-71.058900,42.360100;-83.045800,42.331400;-93.265000,44.977800;-90.199400,38.627000;-95.934500,41.256500;-115.139800,36.169900;-74.172400,40.735700;-106.650400,35.084400;-82.998800,39.961200;-97.516400,35.467600;-122.676500,45.523100;-75.165200,39.952600;-96.731100,43.544600;-86.781600,36.162700;-96.797000,32.776700;-111.891000,40.760800;-73.212100,44.475900;-77.436000,37.540700;-81.632600,38.349800;-87.906500,43.038900;-104.820200,41.140000;-117.161100,32.715700;-122.419400,37.774900;-117.017300,34.895800;-111.651300,35.198300;-105.937800,35.687000;-101.831300,35.222000;-95.369800,29.760400;-95.992800,36.154000;-94.578600,39.099700;-84.512000,39.103100;-81.694400,41.499300;-79.995900,40.440600;-78.878400,42.886400;-73.756200,42.652600;-86.252000,41.676400;-95.675200,39.047300;-90.049000,35.149500;-118.495000,34.010100;-119.580000,37.748900;-112.109200,36.059000;-109.781700,35.065600;-114.737800,36.016100;-112.987000,37.198000;-109.619000,38.616500;-104.870800,38.878000;-105.937700,35.687000;-101.987000,35.187200;-93.055200,34.513600;-90.187000,38.624500;-87.624500,41.882600;-83.536900,35.685000;-86.100000,37.186000;-77.231000,39.811700;-79.062000,43.084000;-74.048800,40.704300;-81.155800,38.070100;-78.183000,38.905000?annotations=distance%2Cduration&sources=0%3B1%3B2%3B3%3B4%3B5%3B6%3B7%3B8%3B9%3B10%3B11%3B12%3B13%3B14%3B15%3B16%3B17%3B18%3B19%3B20%3B21%3B22%3B23%3B24",
+        "retrieved_at_utc": "2026-11-23T20:09:26.556916+00:00",
+        "sha256_uncompressed": "2440fb8e667db2614b5158716cf02ba83b9dc2ce673f47c9361e4d7b8d5c3fb6",
+        "bytes_uncompressed": 51904,
+        "cache_file": "raw/osrm_table_0_515d5f9bc247.json.gz"
+      },
+      {
+        "url": "https://router.project-osrm.org/table/v1/driving/-118.243700,34.052200;-74.006000,40.712800;-112.074000,33.448400;-92.289600,34.746500;-104.990300,39.739200;-72.685100,41.763700;-75.546600,39.744700;-116.202300,43.615000;-87.629800,41.878100;-86.158100,39.768400;-93.625000,41.586800;-97.330100,37.687200;-85.758500,38.252700;-90.071500,29.951100;-76.612200,39.290400;-71.058900,42.360100;-83.045800,42.331400;-93.265000,44.977800;-90.199400,38.627000;-95.934500,41.256500;-115.139800,36.169900;-74.172400,40.735700;-106.650400,35.084400;-82.998800,39.961200;-97.516400,35.467600;-122.676500,45.523100;-75.165200,39.952600;-96.731100,43.544600;-86.781600,36.162700;-96.797000,32.776700;-111.891000,40.760800;-73.212100,44.475900;-77.436000,37.540700;-81.632600,38.349800;-87.906500,43.038900;-104.820200,41.140000;-117.161100,32.715700;-122.419400,37.774900;-117.017300,34.895800;-111.651300,35.198300;-105.937800,35.687000;-101.831300,35.222000;-95.369800,29.760400;-95.992800,36.154000;-94.578600,39.099700;-84.512000,39.103100;-81.694400,41.499300;-79.995900,40.440600;-78.878400,42.886400;-73.756200,42.652600;-86.252000,41.676400;-95.675200,39.047300;-90.049000,35.149500;-118.495000,34.010100;-119.580000,37.748900;-112.109200,36.059000;-109.781700,35.065600;-114.737800,36.016100;-112.987000,37.198000;-109.619000,38.616500;-104.870800,38.878000;-105.937700,35.687000;-101.987000,35.187200;-93.055200,34.513600;-90.187000,38.624500;-87.624500,41.882600;-83.536900,35.685000;-86.100000,37.186000;-77.231000,39.811700;-79.062000,43.084000;-74.048800,40.704300;-81.155800,38.070100;-78.183000,38.905000?annotations=distance%2Cduration&sources=25%3B26%3B27%3B28%3B29%3B30%3B31%3B32%3B33%3B34%3B35%3B36%3B37%3B38%3B39%3B40%3B41%3B42%3B43%3B44%3B45%3B46%3B47%3B48%3B49",
+        "retrieved_at_utc": "2026-11-23T20:09:28.308366+00:00",
+        "sha256_uncompressed": "7b20807a62608a7ca357023552d01dcff14fd7b38b65867e425ef943bdfad71e",
+        "bytes_uncompressed": 51751,
+        "cache_file": "raw/osrm_table_25_1ad5a3749cf5.json.gz"
+      },
+      {
+        "url": "https://router.project-osrm.org/table/v1/driving/-118.243700,34.052200;-74.006000,40.712800;-112.074000,33.448400;-92.289600,34.746500;-104.990300,39.739200;-72.685100,41.763700;-75.546600,39.744700;-116.202300,43.615000;-87.629800,41.878100;-86.158100,39.768400;-93.625000,41.586800;-97.330100,37.687200;-85.758500,38.252700;-90.071500,29.951100;-76.612200,39.290400;-71.058900,42.360100;-83.045800,42.331400;-93.265000,44.977800;-90.199400,38.627000;-95.934500,41.256500;-115.139800,36.169900;-74.172400,40.735700;-106.650400,35.084400;-82.998800,39.961200;-97.516400,35.467600;-122.676500,45.523100;-75.165200,39.952600;-96.731100,43.544600;-86.781600,36.162700;-96.797000,32.776700;-111.891000,40.760800;-73.212100,44.475900;-77.436000,37.540700;-81.632600,38.349800;-87.906500,43.038900;-104.820200,41.140000;-117.161100,32.715700;-122.419400,37.774900;-117.017300,34.895800;-111.651300,35.198300;-105.937800,35.687000;-101.831300,35.222000;-95.369800,29.760400;-95.992800,36.154000;-94.578600,39.099700;-84.512000,39.103100;-81.694400,41.499300;-79.995900,40.440600;-78.878400,42.886400;-73.756200,42.652600;-86.252000,41.676400;-95.675200,39.047300;-90.049000,35.149500;-118.495000,34.010100;-119.580000,37.748900;-112.109200,36.059000;-109.781700,35.065600;-114.737800,36.016100;-112.987000,37.198000;-109.619000,38.616500;-104.870800,38.878000;-105.937700,35.687000;-101.987000,35.187200;-93.055200,34.513600;-90.187000,38.624500;-87.624500,41.882600;-83.536900,35.685000;-86.100000,37.186000;-77.231000,39.811700;-79.062000,43.084000;-74.048800,40.704300;-81.155800,38.070100;-78.183000,38.905000?annotations=distance%2Cduration&sources=50%3B51%3B52%3B53%3B54%3B55%3B56%3B57%3B58%3B59%3B60%3B61%3B62%3B63%3B64%3B65%3B66%3B67%3B68%3B69%3B70%3B71%3B72",
+        "retrieved_at_utc": "2026-11-23T20:09:28.678405+00:00",
+        "sha256_uncompressed": "658a91e8eec6555f1e37326ed37148111c4dfb7f04f123018ae6322538ac10b5",
+        "bytes_uncompressed": 48765,
+        "cache_file": "raw/osrm_table_50_20dae57761ad.json.gz"
+      }
+    ],
+    "osrm_route": {
+      "url": "https://router.project-osrm.org/route/v1/driving/-118.2437,34.0522;-74.006,40.7128?overview=full&geometries=geojson&steps=false&alternatives=false",
+      "retrieved_at_utc": "2026-11-23T20:03:12.433155+00:00",
+      "sha256_uncompressed": "64992c981134766545f1d592beb811ae1333c635d9720b1874cdeb3471b3a91f",
+      "bytes_uncompressed": 788856,
+      "cache_file": "raw/osrm_la_ny_route_3dbe0c92e0c3.json.gz"
+    }
+  },
+  "limitations": [
+    "Snapshot public/operational status is not live availability; no queues or charger reservations.",
+    "All connector types and charging levels retained; no Model 3 compatibility filter or invented missing power values.",
+    "City/tourist nodes do not enable charging. Coordinates are representative approaches, not surveyed entrances.",
+    "Tourist choices are curated examples, not an exhaustive inventory or popularity ranking. Stops are optional.",
+    "Road matrix covers city/tourist nodes only; station access roads and station-to-station edges are not collected.",
+    "OSRM estimates describe one selected driving route per pair, not all time-energy alternatives or an EV-feasible no-charge leg.",
+    "Times exclude charging, traffic delays, sightseeing, entrance/parking restrictions and stop durations.",
+    "Line is planar longitude/latitude, not a geodesic; state boundaries are generalized Census-derived 2017 data."
+  ]
+}

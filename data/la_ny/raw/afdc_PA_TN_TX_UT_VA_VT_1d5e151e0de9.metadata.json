@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=PA%2CTN%2CTX%2CUT%2CVA%2CVT&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:49.798119+00:00",
+  "sha256_uncompressed": "383c0f1f3c1b58e10c71f76accad6526b75ee28b826a51f794e374223b3f6fca",
+  "bytes_uncompressed": 35260346,
+  "cache_file": "raw/afdc_PA_TN_TX_UT_VA_VT_1d5e151e0de9.json.gz"
+}

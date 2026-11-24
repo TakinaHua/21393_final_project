@@ -1,0 +1,20 @@
+leg,source,destination,from_name,to_name,distance_km,driving_min,energy_kwh
+1,stop_000,afdc_102319,Los Angeles,"Primm, NV - Tesla Supercharger",364.9445,250.06333333333333,58.959159757019
+2,afdc_102319,afdc_405693,"Primm, NV - Tesla Supercharger","Moapa, NV - Tesla Supercharger",147.1029,99.695,23.76543113218802
+3,afdc_405693,afdc_450027,"Moapa, NV - Tesla Supercharger","Toquerville, UT - Tesla Supercharger",144.8713,97.13166666666666,23.404901624512842
+4,afdc_450027,afdc_327925,"Toquerville, UT - Tesla Supercharger","Richfield, UT - West 1250 South - Tesla Supercharger",229.5729,138.79666666666665,37.08899651037938
+5,afdc_327925,afdc_420787,"Richfield, UT - West 1250 South - Tesla Supercharger","Fruita, CO Rechargery Relay - Kokopelli Blvd",345.6995,208.67666666666668,55.850004722421055
+6,afdc_420787,afdc_195776,"Fruita, CO Rechargery Relay - Kokopelli Blvd","Edwards, CO - Tesla Supercharger",232.9119,155.94333333333333,37.6284336972083
+7,afdc_195776,afdc_153788,"Edwards, CO - Tesla Supercharger","Idaho Springs, CO - Tesla Supercharger",124.49289999999999,92.14,20.112638441501627
+8,afdc_153788,afdc_422986,"Idaho Springs, CO - Tesla Supercharger","Sterling, CO - Tesla Supercharger",249.5934,165.9633333333333,40.32343861846814
+9,afdc_422986,afdc_222343,"Sterling, CO - Tesla Supercharger","North Platte, NE - Tesla Supercharger",222.0931,141.42000000000002,35.880586127018205
+10,afdc_222343,afdc_470552,"North Platte, NE - Tesla Supercharger",Shoemaker's Travel Center - Tesla Supercharger,353.529,225.87,57.11491141732283
+11,afdc_470552,afdc_206272,Shoemaker's Travel Center - Tesla Supercharger,"Des Moines, IA - Tesla Supercharger",314.8775,213.95833333333334,50.87050997176489
+12,afdc_206272,afdc_212749,"Des Moines, IA - Tesla Supercharger","Walcott, IA - Tesla Supercharger",240.7558,164.53833333333333,38.89566680585381
+13,afdc_212749,afdc_459635,"Walcott, IA - Tesla Supercharger",Walmart EV Charging,218.1629,149.28,35.245636731488105
+14,afdc_459635,afdc_205153,Walmart EV Charging,"Elkhart, IN - George Craig Travel Plaza - Tesla Supercharger",221.5308,165.13500000000002,35.7897429014555
+15,afdc_205153,afdc_203255,"Elkhart, IN - George Craig Travel Plaza - Tesla Supercharger","Genoa, OH - Wyandot Service Plaza - Tesla Supercharger",231.4307,156.60333333333335,37.3891361946234
+16,afdc_203255,afdc_220196,"Genoa, OH - Wyandot Service Plaza - Tesla Supercharger","Girard, OH - Tesla Supercharger",242.2905,166.25333333333336,39.14360758172273
+17,afdc_220196,afdc_314457,"Girard, OH - Tesla Supercharger","Clearfield, PA - Tesla Supercharger",209.3953,142.25666666666666,33.82917387457249
+18,afdc_314457,afdc_389841,"Clearfield, PA - Tesla Supercharger",LOVE'S 324 - PA #324 DC2,197.44060000000002,133.48833333333334,31.897814264694187
+19,afdc_389841,stop_001,LOVE'S 324 - PA #324 DC2,New York City,225.6155,179.92999999999998,36.44965277777777

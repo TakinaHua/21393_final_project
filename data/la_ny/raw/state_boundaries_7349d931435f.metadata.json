@@ -1,0 +1,7 @@
+{
+  "url": "https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/states-10m.json",
+  "retrieved_at_utc": "2026-11-23T20:01:35.034680+00:00",
+  "sha256_uncompressed": "d76b391ccfa8bff601d51e3e3da5d43a89fa46cd5caca72ce731b383be5596d0",
+  "bytes_uncompressed": 114554,
+  "cache_file": "raw/state_boundaries_7349d931435f.json.gz"
+}

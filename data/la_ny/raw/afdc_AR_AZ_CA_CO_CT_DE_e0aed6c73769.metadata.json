@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=AR%2CAZ%2CCA%2CCO%2CCT%2CDE&status=E",
+  "retrieved_at_utc": "2026-11-23T20:02:18.111094+00:00",
+  "sha256_uncompressed": "9f585fcaf012c64abb8684d55a154ac897dfe98fd515d1cad7ff194f16afec9a",
+  "bytes_uncompressed": 93632358,
+  "cache_file": "raw/afdc_AR_AZ_CA_CO_CT_DE_e0aed6c73769.json.gz"
+}

@@ -1,0 +1,2485 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.080992,
+          35.262682
+        ]
+      },
+      "properties": {
+        "id": "afdc_101999",
+        "afdc_id": 101999,
+        "name": "Baker, CA - Tesla Supercharger",
+        "city": "Baker",
+        "state": "CA",
+        "longitude": -116.080992,
+        "latitude": 35.262682,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.00385254,
+        "corridor_offset_km": 0.4021391080214,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.340188,
+          39.5527
+        ]
+      },
+      "properties": {
+        "id": "afdc_102084",
+        "afdc_id": 102084,
+        "name": "Glenwood Springs, CO - Tesla Supercharger",
+        "city": "Glenwood Springs",
+        "state": "CO",
+        "longitude": -107.340188,
+        "latitude": 39.5527,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 120.0,
+        "effective_power_kw": 120.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.436152607,
+        "corridor_offset_km": 0.7725399502346291,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.806327,
+          41.59903
+        ]
+      },
+      "properties": {
+        "id": "afdc_102144",
+        "afdc_id": 102144,
+        "name": "West Des Moines, IA - Tesla Supercharger",
+        "city": "West Des Moines",
+        "state": "IA",
+        "longitude": -93.806327,
+        "latitude": 41.59903,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.171582524,
+        "corridor_offset_km": 1.51236246589725,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.721264,
+          41.585217
+        ]
+      },
+      "properties": {
+        "id": "afdc_102159",
+        "afdc_id": 102159,
+        "name": "Country Club Hills, IL - Tesla Supercharger",
+        "city": "Country Club Hills",
+        "state": "IL",
+        "longitude": -87.721264,
+        "latitude": 41.585217,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.4413549,
+        "corridor_offset_km": 1.164544836378223,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.12637,
+          41.348585
+        ]
+      },
+      "properties": {
+        "id": "afdc_102165",
+        "afdc_id": 102165,
+        "name": "Peru, IL - Tesla Supercharger",
+        "city": "Peru",
+        "state": "IL",
+        "longitude": -89.12637,
+        "latitude": 41.348585,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.107394243,
+        "corridor_offset_km": 1.9318463420467575,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.170558,
+          40.917376
+        ]
+      },
+      "properties": {
+        "id": "afdc_102280",
+        "afdc_id": 102280,
+        "name": "Gothenburg, NE - Tesla Supercharger",
+        "city": "Gothenburg",
+        "state": "NE",
+        "longitude": -100.170558,
+        "latitude": 40.917376,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 9.042351847,
+        "corridor_offset_km": 0.7699619614457062,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.379811,
+          40.829789
+        ]
+      },
+      "properties": {
+        "id": "afdc_102281",
+        "afdc_id": 102281,
+        "name": "Grand Island, NE - Tesla Supercharger",
+        "city": "Grand Island",
+        "state": "NE",
+        "longitude": -98.379811,
+        "latitude": 40.829789,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 14.76294908,
+        "corridor_offset_km": 1.3009750949579908,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.679657,
+          40.860819
+        ]
+      },
+      "properties": {
+        "id": "afdc_102282",
+        "afdc_id": 102282,
+        "name": "Lincoln, NE - Tesla Supercharger",
+        "city": "Lincoln",
+        "state": "NE",
+        "longitude": -96.679657,
+        "latitude": 40.860819,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 5.219420147,
+        "corridor_offset_km": 2.1823549310031045,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.709412,
+          41.116476
+        ]
+      },
+      "properties": {
+        "id": "afdc_102283",
+        "afdc_id": 102283,
+        "name": "Ogallala, NE - Tesla Supercharger",
+        "city": "Ogallala",
+        "state": "NE",
+        "longitude": -101.709412,
+        "latitude": 41.116476,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 5.219647267,
+        "corridor_offset_km": 0.25759965492774356,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.387703,
+          35.610749
+        ]
+      },
+      "properties": {
+        "id": "afdc_102319",
+        "afdc_id": 102319,
+        "name": "Primm, NV - Tesla Supercharger",
+        "city": "Primm",
+        "state": "NV",
+        "longitude": -115.387703,
+        "latitude": 35.610749,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 0.6373538509,
+        "corridor_offset_km": 0.5076399787516863,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.662928,
+          41.410157
+        ]
+      },
+      "properties": {
+        "id": "afdc_102361",
+        "afdc_id": 102361,
+        "name": "Sandusky, OH - Tesla Supercharger",
+        "city": "Sandusky",
+        "state": "OH",
+        "longitude": -82.662928,
+        "latitude": 41.410157,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.973854738,
+        "corridor_offset_km": 8.558142783180886,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.785113,
+          41.140959
+        ]
+      },
+      "properties": {
+        "id": "afdc_102392",
+        "afdc_id": 102392,
+        "name": "Falls Creek, PA - Tesla Supercharger",
+        "city": "Falls Creek",
+        "state": "PA",
+        "longitude": -78.785113,
+        "latitude": 41.140959,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.164619027,
+        "corridor_offset_km": 0.5725888362921024,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.451571,
+          41.500563
+        ]
+      },
+      "properties": {
+        "id": "afdc_117079",
+        "afdc_id": 117079,
+        "name": "Shelby, IA - Tesla Supercharger",
+        "city": "Shelby",
+        "state": "IA",
+        "longitude": -95.451571,
+        "latitude": 41.500563,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.999177542,
+        "corridor_offset_km": 0.5658968657589136,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.622212,
+          40.270912
+        ]
+      },
+      "properties": {
+        "id": "afdc_122334",
+        "afdc_id": 122334,
+        "name": "Brush, CO - Tesla Supercharger",
+        "city": "Brush",
+        "state": "CO",
+        "longitude": -103.622212,
+        "latitude": 40.270912,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 150.0,
+        "effective_power_kw": 150.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 11.77645412,
+        "corridor_offset_km": 0.6702635940579911,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.518323,
+          39.74158
+        ]
+      },
+      "properties": {
+        "id": "afdc_153788",
+        "afdc_id": 153788,
+        "name": "Idaho Springs, CO - Tesla Supercharger",
+        "city": "Idaho Springs",
+        "state": "CO",
+        "longitude": -105.518323,
+        "latitude": 39.74158,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 2.593540978,
+        "corridor_offset_km": 0.364725541497626,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.15917,
+          36.166039
+        ]
+      },
+      "properties": {
+        "id": "afdc_166933",
+        "afdc_id": 166933,
+        "name": "Las Vegas, NV - Grand Central Parkway - Tesla Supercharger",
+        "city": "Las Vegas",
+        "state": "NV",
+        "longitude": -115.15917,
+        "latitude": 36.166039,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.171867797,
+        "corridor_offset_km": 0.5051110172038303,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.748579,
+          39.971975
+        ]
+      },
+      "properties": {
+        "id": "afdc_167426",
+        "afdc_id": 167426,
+        "name": "Brighton, CO - Tesla Supercharger",
+        "city": "Brighton",
+        "state": "CO",
+        "longitude": -104.748579,
+        "latitude": 39.971975,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.799380812,
+        "corridor_offset_km": 0.22781172550146014,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.385738,
+          34.424701
+        ]
+      },
+      "properties": {
+        "id": "afdc_169469",
+        "afdc_id": 169469,
+        "name": "Hesperia, CA - Tesla Supercharger",
+        "city": "Hesperia",
+        "state": "CA",
+        "longitude": -117.385738,
+        "latitude": 34.424701,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.751695824,
+        "corridor_offset_km": 0.2982826917859055,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.621542,
+          41.705135
+        ]
+      },
+      "properties": {
+        "id": "afdc_190506",
+        "afdc_id": 190506,
+        "name": "Rolling Prairie, IN - S Knute Rockne Plaza - Tesla Supercharger",
+        "city": "Rolling Prairie",
+        "state": "IN",
+        "longitude": -86.621542,
+        "latitude": 41.705135,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.914818345,
+        "corridor_offset_km": 0.7388494144829205,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.330148,
+          41.74492
+        ]
+      },
+      "properties": {
+        "id": "afdc_190509",
+        "afdc_id": 190509,
+        "name": "Howe, IN - Gene Stratton Travel Plaza - Tesla Supercharger",
+        "city": "Howe",
+        "state": "IN",
+        "longitude": -85.330148,
+        "latitude": 41.74492,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.598072565,
+        "corridor_offset_km": 0.8642808754969817,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.587126,
+          39.648563
+        ]
+      },
+      "properties": {
+        "id": "afdc_195776",
+        "afdc_id": 195776,
+        "name": "Edwards, CO - Tesla Supercharger",
+        "city": "Edwards",
+        "state": "CO",
+        "longitude": -106.587126,
+        "latitude": 39.648563,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 12.88376069,
+        "corridor_offset_km": 0.41693935134357796,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.101017,
+          40.933864
+        ]
+      },
+      "properties": {
+        "id": "afdc_201310",
+        "afdc_id": 201310,
+        "name": "Columbia, NJ - Tesla Supercharger",
+        "city": "Columbia",
+        "state": "NJ",
+        "longitude": -75.101017,
+        "latitude": 40.933864,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.011707866,
+        "corridor_offset_km": 0.8190429739218577,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.370486,
+          41.490081
+        ]
+      },
+      "properties": {
+        "id": "afdc_203255",
+        "afdc_id": 203255,
+        "name": "Genoa, OH - Wyandot Service Plaza - Tesla Supercharger",
+        "city": "Genoa",
+        "state": "OH",
+        "longitude": -83.370486,
+        "latitude": 41.490081,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 11.44325326,
+        "corridor_offset_km": 0.3867872597965127,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.005135,
+          41.73169
+        ]
+      },
+      "properties": {
+        "id": "afdc_205153",
+        "afdc_id": 205153,
+        "name": "Elkhart, IN - George Craig Travel Plaza - Tesla Supercharger",
+        "city": "Elkhart",
+        "state": "IN",
+        "longitude": -86.005135,
+        "latitude": 41.73169,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.553078694,
+        "corridor_offset_km": 0.07889939251270894,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.621119,
+          41.652428
+        ]
+      },
+      "properties": {
+        "id": "afdc_206272",
+        "afdc_id": 206272,
+        "name": "Des Moines, IA - Tesla Supercharger",
+        "city": "Des Moines",
+        "state": "IA",
+        "longitude": -93.621119,
+        "latitude": 41.652428,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 10.44062791,
+        "corridor_offset_km": 0.34093045123811194,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.44956,
+          41.311888
+        ]
+      },
+      "properties": {
+        "id": "afdc_206273",
+        "afdc_id": 206273,
+        "name": "Twinsburg, OH - Tesla Supercharger",
+        "city": "Twinsburg",
+        "state": "OH",
+        "longitude": -81.44956,
+        "latitude": 41.311888,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.643460968,
+        "corridor_offset_km": 6.363812561563577,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.782438,
+          41.619828
+        ]
+      },
+      "properties": {
+        "id": "afdc_212749",
+        "afdc_id": 212749,
+        "name": "Walcott, IA - Tesla Supercharger",
+        "city": "Walcott",
+        "state": "IA",
+        "longitude": -90.782438,
+        "latitude": 41.619828,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 9.218855285,
+        "corridor_offset_km": 0.5379399636516338,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.726635,
+          41.700059
+        ]
+      },
+      "properties": {
+        "id": "afdc_220195",
+        "afdc_id": 220195,
+        "name": "Grinnell, IA - Tesla Supercharger",
+        "city": "Grinnell",
+        "state": "IA",
+        "longitude": -92.726635,
+        "latitude": 41.700059,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 24.88494785,
+        "corridor_offset_km": 0.45552806193259066,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.700672,
+          41.149384
+        ]
+      },
+      "properties": {
+        "id": "afdc_220196",
+        "afdc_id": 220196,
+        "name": "Girard, OH - Tesla Supercharger",
+        "city": "Girard",
+        "state": "OH",
+        "longitude": -80.700672,
+        "latitude": 41.149384,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.6863769,
+        "corridor_offset_km": 0.5593590445337875,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.085771,
+          34.844499
+        ]
+      },
+      "properties": {
+        "id": "afdc_220686",
+        "afdc_id": 220686,
+        "name": "Barstow, CA - Tanger Way - Tesla Supercharger",
+        "city": "Barstow",
+        "state": "CA",
+        "longitude": -117.085771,
+        "latitude": 34.844499,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 4.924289144,
+        "corridor_offset_km": 0.1781249215222069,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.520815,
+          41.675748
+        ]
+      },
+      "properties": {
+        "id": "afdc_221783",
+        "afdc_id": 221783,
+        "name": "Iowa City, IA - Tesla Supercharger",
+        "city": "Iowa City",
+        "state": "IA",
+        "longitude": -91.520815,
+        "latitude": 41.675748,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 4.36408205,
+        "corridor_offset_km": 1.2833620469013403,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.762783,
+          41.120535
+        ]
+      },
+      "properties": {
+        "id": "afdc_222343",
+        "afdc_id": 222343,
+        "name": "North Platte, NE - Tesla Supercharger",
+        "city": "North Platte",
+        "state": "NE",
+        "longitude": -100.762783,
+        "latitude": 41.120535,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.31362724,
+        "corridor_offset_km": 1.1056106324894581,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.524575,
+          41.025323
+        ]
+      },
+      "properties": {
+        "id": "afdc_224154",
+        "afdc_id": 224154,
+        "name": "Mill Hall, PA - Tesla Supercharger",
+        "city": "Mill Hall",
+        "state": "PA",
+        "longitude": -77.524575,
+        "latitude": 41.025323,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 10.96302907,
+        "corridor_offset_km": 0.7336029156507518,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.083336,
+          40.682253
+        ]
+      },
+      "properties": {
+        "id": "afdc_224564",
+        "afdc_id": 224564,
+        "name": "Kearney, NE - Tesla Supercharger",
+        "city": "Kearney",
+        "state": "NE",
+        "longitude": -99.083336,
+        "latitude": 40.682253,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 9.554467239,
+        "corridor_offset_km": 1.6132039742864557,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.045897,
+          39.452514
+        ]
+      },
+      "properties": {
+        "id": "afdc_233043",
+        "afdc_id": 233043,
+        "name": "Parachute, CO - Tesla Supercharger",
+        "city": "Parachute",
+        "state": "CO",
+        "longitude": -108.045897,
+        "latitude": 39.452514,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.184292503,
+        "corridor_offset_km": 0.4212744698598085,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.591684,
+          41.092161
+        ]
+      },
+      "properties": {
+        "id": "afdc_237663",
+        "afdc_id": 237663,
+        "name": "Blakeslee, PA - Tesla Supercharger",
+        "city": "Blakeslee",
+        "state": "PA",
+        "longitude": -75.591684,
+        "latitude": 41.092161,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.911225498,
+        "corridor_offset_km": 1.7551169620316702,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.354218,
+          34.463006
+        ]
+      },
+      "properties": {
+        "id": "afdc_252516",
+        "afdc_id": 252516,
+        "name": "Victorville, CA - Amargosa Road - Tesla Supercharger",
+        "city": "Victorville",
+        "state": "CA",
+        "longitude": -117.354218,
+        "latitude": 34.463006,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 9.318203538,
+        "corridor_offset_km": 0.6859036183315081,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.320922,
+          34.507742
+        ]
+      },
+      "properties": {
+        "id": "afdc_253745",
+        "afdc_id": 253745,
+        "name": "Green Tree Inn",
+        "city": "Victorville",
+        "state": "CA",
+        "longitude": -117.320922,
+        "latitude": 34.507742,
+        "connector": "TESLA",
+        "network": "eVgo Network",
+        "reported_power_kw": 350.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-22",
+        "road_snap_m": 6.630804462,
+        "corridor_offset_km": 0.4260250271516882,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.044561,
+          41.617626
+        ]
+      },
+      "properties": {
+        "id": "afdc_256576",
+        "afdc_id": 256576,
+        "name": "Chesterton, IN - Tesla Supercharger",
+        "city": "Chesterton",
+        "state": "IN",
+        "longitude": -87.044561,
+        "latitude": 41.617626,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 0.1110660071,
+        "corridor_offset_km": 4.898448988827107,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.40879,
+          41.603772
+        ]
+      },
+      "properties": {
+        "id": "afdc_261472",
+        "afdc_id": 261472,
+        "name": "West Unity, OH - Tiffin River Service Plaza - Tesla Supercharger",
+        "city": "West Unity",
+        "state": "OH",
+        "longitude": -84.40879,
+        "latitude": 41.603772,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 13.21427386,
+        "corridor_offset_km": 0.14476562834459164,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.769144,
+          34.919556
+        ]
+      },
+      "properties": {
+        "id": "afdc_261473",
+        "afdc_id": 261473,
+        "name": "Yermo, CA - Sunrise Canyon Road - Tesla Supercharger",
+        "city": "Yermo",
+        "state": "CA",
+        "longitude": -116.769144,
+        "latitude": 34.919556,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.314796173,
+        "corridor_offset_km": 0.7560049256644247,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.220201,
+          34.008045
+        ]
+      },
+      "properties": {
+        "id": "afdc_302966",
+        "afdc_id": 302966,
+        "name": "Vernon, CA - Tesla Supercharger",
+        "city": "Vernon",
+        "state": "CA",
+        "longitude": -118.220201,
+        "latitude": 34.008045,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.990579609,
+        "corridor_offset_km": 4.98701912393538,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.05237,
+          41.233639
+        ]
+      },
+      "properties": {
+        "id": "afdc_306848",
+        "afdc_id": 306848,
+        "name": "Omaha, NE - Tesla Supercharger",
+        "city": "Omaha",
+        "state": "NE",
+        "longitude": -96.05237,
+        "latitude": 41.233639,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 2.180058961,
+        "corridor_offset_km": 1.339156932807059,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.399818,
+          41.035563
+        ]
+      },
+      "properties": {
+        "id": "afdc_314457",
+        "afdc_id": 314457,
+        "name": "Clearfield, PA - Tesla Supercharger",
+        "city": "Clearfield",
+        "state": "PA",
+        "longitude": -78.399818,
+        "latitude": 41.035563,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.570119446,
+        "corridor_offset_km": 0.6424675214067975,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.167647,
+          35.963817
+        ]
+      },
+      "properties": {
+        "id": "afdc_318170",
+        "afdc_id": 318170,
+        "name": "Henderson, NV - Las Vegas Boulevard South - Tesla Supercharger",
+        "city": "Henderson",
+        "state": "NV",
+        "longitude": -115.167647,
+        "latitude": 35.963817,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.567716778,
+        "corridor_offset_km": 1.4282826461410798,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.238271,
+          34.014266
+        ]
+      },
+      "properties": {
+        "id": "afdc_322837",
+        "afdc_id": 322837,
+        "name": "Vernon, CA - E 25th St - Tesla Supercharger",
+        "city": "Vernon",
+        "state": "CA",
+        "longitude": -118.238271,
+        "latitude": 34.014266,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 7.769470864,
+        "corridor_offset_km": 4.263200675512084,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.103096,
+          38.750886
+        ]
+      },
+      "properties": {
+        "id": "afdc_327925",
+        "afdc_id": 327925,
+        "name": "Richfield, UT - West 1250 South - Tesla Supercharger",
+        "city": "Richfield",
+        "state": "UT",
+        "longitude": -112.103096,
+        "latitude": 38.750886,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 9.038291038,
+        "corridor_offset_km": 0.373210923669913,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.740216,
+          40.76827
+        ]
+      },
+      "properties": {
+        "id": "afdc_347201",
+        "afdc_id": 347201,
+        "name": "Lexington, NE - Tesla Supercharger",
+        "city": "Lexington",
+        "state": "NE",
+        "longitude": -99.740216,
+        "latitude": 40.76827,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 250.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to all vehicles.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 10.32795424,
+        "corridor_offset_km": 2.957376750120189,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.141408,
+          39.506501
+        ]
+      },
+      "properties": {
+        "id": "afdc_350458",
+        "afdc_id": 350458,
+        "name": "Frisco, CO - Frontage Road - Tesla Supercharger",
+        "city": "Frisco",
+        "state": "CO",
+        "longitude": -106.141408,
+        "latitude": 39.506501,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to all vehicles.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 5.22103216,
+        "corridor_offset_km": 0.850048794922562,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98476797,
+          40.71029398
+        ]
+      },
+      "properties": {
+        "id": "afdc_358440",
+        "afdc_id": 358440,
+        "name": "Revel - Lower Manhattan",
+        "city": "New York",
+        "state": "NY",
+        "longitude": -73.98476797,
+        "latitude": 40.71029398,
+        "connector": "TESLA",
+        "network": "REVEL",
+        "reported_power_kw": 320.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-02-13",
+        "road_snap_m": 12.37834818,
+        "corridor_offset_km": 1.8412735753835041,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.973415,
+          41.204371
+        ]
+      },
+      "properties": {
+        "id": "afdc_374983",
+        "afdc_id": 374983,
+        "name": "Barkeyville, PA - Tesla Supercharger",
+        "city": "Harrisville",
+        "state": "PA",
+        "longitude": -79.973415,
+        "latitude": 41.204371,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to Teslas only.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 0.6707873735,
+        "corridor_offset_km": 0.6050449998082352,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.002444,
+          34.893641
+        ]
+      },
+      "properties": {
+        "id": "afdc_375431",
+        "afdc_id": 375431,
+        "name": "Barstow, CA - 1503 East Main Street - Tesla Supercharger",
+        "city": "Barstow",
+        "state": "CA",
+        "longitude": -117.002444,
+        "latitude": 34.893641,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 13.53258884,
+        "corridor_offset_km": 0.2768768136558159,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.318189,
+          41.027039
+        ]
+      },
+      "properties": {
+        "id": "afdc_389841",
+        "afdc_id": 389841,
+        "name": "LOVE'S 324 - PA #324 DC2",
+        "city": "Mifflinville",
+        "state": "PA",
+        "longitude": -76.318189,
+        "latitude": 41.027039,
+        "connector": "TESLA",
+        "network": "ChargePoint Network",
+        "reported_power_kw": 320.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 11.66182302,
+        "corridor_offset_km": 0.47012890963763204,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.045799,
+          41.171142
+        ]
+      },
+      "properties": {
+        "id": "afdc_390734",
+        "afdc_id": 390734,
+        "name": "LOVE'S 829 - PA #829 DC2",
+        "city": "Brookville",
+        "state": "PA",
+        "longitude": -79.045799,
+        "latitude": 41.171142,
+        "connector": "TESLA",
+        "network": "ChargePoint Network",
+        "reported_power_kw": 280.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 14.38079659,
+        "corridor_offset_km": 0.40431632358244907,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.66528,
+          41.5789
+        ]
+      },
+      "properties": {
+        "id": "afdc_391241",
+        "afdc_id": 391241,
+        "name": "Maumee, OH",
+        "city": "Maumee",
+        "state": "OH",
+        "longitude": -83.66528,
+        "latitude": 41.5789,
+        "connector": "TESLA",
+        "network": "RIVIAN_ADVENTURE",
+        "reported_power_kw": 300.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 5.52047664,
+        "corridor_offset_km": 1.4694510146063438,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.82397,
+          41.34414
+        ]
+      },
+      "properties": {
+        "id": "afdc_391314",
+        "afdc_id": 391314,
+        "name": "Strongsville, OH",
+        "city": "Strongsville",
+        "state": "OH",
+        "longitude": -81.82397,
+        "latitude": 41.34414,
+        "connector": "TESLA",
+        "network": "RIVIAN_ADVENTURE",
+        "reported_power_kw": 300.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 8.58230408,
+        "corridor_offset_km": 0.8831670295117552,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.556285,
+          34.068955
+        ]
+      },
+      "properties": {
+        "id": "afdc_391767",
+        "afdc_id": 391767,
+        "name": "Ontario, CA - Ontario Mills Pkwy - Tesla Supercharger",
+        "city": "Ontario",
+        "state": "CA",
+        "longitude": -117.556285,
+        "latitude": 34.068955,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 6.010281467,
+        "corridor_offset_km": 0.9737393692551147,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.794918,
+          41.019164
+        ]
+      },
+      "properties": {
+        "id": "afdc_395412",
+        "afdc_id": 395412,
+        "name": "Milton, PA - Tesla Supercharger",
+        "city": "Milton",
+        "state": "PA",
+        "longitude": -76.794918,
+        "latitude": 41.019164,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.595991194,
+        "corridor_offset_km": 0.629553275585511,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.5690343,
+          36.665496
+        ]
+      },
+      "properties": {
+        "id": "afdc_405693",
+        "afdc_id": 405693,
+        "name": "Moapa, NV - Tesla Supercharger",
+        "city": "Moapa",
+        "state": "NV",
+        "longitude": -114.5690343,
+        "latitude": 36.665496,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 1.273969658,
+        "corridor_offset_km": 0.7443163234647164,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.574311,
+          34.076981
+        ]
+      },
+      "properties": {
+        "id": "afdc_420630",
+        "afdc_id": 420630,
+        "name": "Ontario, CA - N Haven Ave - Tesla Supercharger",
+        "city": "Ontario",
+        "state": "CA",
+        "longitude": -117.574311,
+        "latitude": 34.076981,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 4.436949656,
+        "corridor_offset_km": 1.2383253703118673,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.737341,
+          39.150788
+        ]
+      },
+      "properties": {
+        "id": "afdc_420787",
+        "afdc_id": 420787,
+        "name": "Fruita, CO Rechargery Relay - Kokopelli Blvd",
+        "city": "Fruita",
+        "state": "CO",
+        "longitude": -108.737341,
+        "latitude": 39.150788,
+        "connector": "TESLA",
+        "network": "IONNA",
+        "reported_power_kw": 400.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 2.073902645,
+        "corridor_offset_km": 0.5211545782795234,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.147756,
+          38.995129
+        ]
+      },
+      "properties": {
+        "id": "afdc_421302",
+        "afdc_id": 421302,
+        "name": "Green River, UT - Main Street - Tesla Supercharger",
+        "city": "Green River",
+        "state": "UT",
+        "longitude": -110.147756,
+        "latitude": 38.995129,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 43.71402653,
+        "corridor_offset_km": 2.2482304227172416,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.073282,
+          37.658244
+        ]
+      },
+      "properties": {
+        "id": "afdc_421675",
+        "afdc_id": 421675,
+        "name": "Cedar City, UT - South Main Street - Tesla Supercharger",
+        "city": "Cedar City",
+        "state": "UT",
+        "longitude": -113.073282,
+        "latitude": 37.658244,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 10.67445862,
+        "corridor_offset_km": 0.8240076925458988,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.552632,
+          39.091349
+        ]
+      },
+      "properties": {
+        "id": "afdc_422571",
+        "afdc_id": 422571,
+        "name": "Grand Junction, CO - Patterson Road - Tesla Supercharger",
+        "city": "Grand Junction",
+        "state": "CO",
+        "longitude": -108.552632,
+        "latitude": 39.091349,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to all vehicles.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.028720704,
+        "corridor_offset_km": 2.2862950958213646,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.648338,
+          38.294344
+        ]
+      },
+      "properties": {
+        "id": "afdc_422573",
+        "afdc_id": 422573,
+        "name": "Beaver, UT - West 1425 North - Tesla Supercharger",
+        "city": "Beaver",
+        "state": "UT",
+        "longitude": -112.648338,
+        "latitude": 38.294344,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 13.65234437,
+        "corridor_offset_km": 0.6537353632635805,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.181034,
+          40.617725
+        ]
+      },
+      "properties": {
+        "id": "afdc_422986",
+        "afdc_id": 422986,
+        "name": "Sterling, CO - Tesla Supercharger",
+        "city": "Sterling",
+        "state": "CO",
+        "longitude": -103.181034,
+        "latitude": 40.617725,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. Open to all vehicles.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 8.146708718,
+        "corridor_offset_km": 0.8124193033579971,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.139048,
+          38.993922
+        ]
+      },
+      "properties": {
+        "id": "afdc_423049",
+        "afdc_id": 423049,
+        "name": "Green River, UT",
+        "city": "Green River",
+        "state": "UT",
+        "longitude": -110.139048,
+        "latitude": 38.993922,
+        "connector": "TESLA",
+        "network": "RIVIAN_ADVENTURE",
+        "reported_power_kw": 300.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 9.065725077,
+        "corridor_offset_km": 2.1638454110622405,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.066689,
+          35.268984
+        ]
+      },
+      "properties": {
+        "id": "afdc_434861",
+        "afdc_id": 434861,
+        "name": "Baker, CA - Mojave Pointe Rd - Tesla Supercharger",
+        "city": "Baker",
+        "state": "CA",
+        "longitude": -116.066689,
+        "latitude": 35.268984,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.555217531,
+        "corridor_offset_km": 1.545431314112788,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.475253,
+          41.489001
+        ]
+      },
+      "properties": {
+        "id": "afdc_446610",
+        "afdc_id": 446610,
+        "name": "Moline, IL - Tesla Supercharger",
+        "city": "Moline",
+        "state": "IL",
+        "longitude": -90.475253,
+        "latitude": 41.489001,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 4.344889844,
+        "corridor_offset_km": 3.872902759631274,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.138554,
+          34.077346
+        ]
+      },
+      "properties": {
+        "id": "afdc_448077",
+        "afdc_id": 448077,
+        "name": "Alhambra, CA - West Valley Boulevard - Tesla Supercharger",
+        "city": "Alhambra",
+        "state": "CA",
+        "longitude": -118.138554,
+        "latitude": 34.077346,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-06-18",
+        "road_snap_m": 3.601545605,
+        "corridor_offset_km": 0.6853382267744005,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.55616,
+          34.071708
+        ]
+      },
+      "properties": {
+        "id": "afdc_449672",
+        "afdc_id": 449672,
+        "name": "Ontario, CA - Mills Circle - Tesla Supercharger",
+        "city": "Ontario",
+        "state": "CA",
+        "longitude": -117.55616,
+        "latitude": 34.071708,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-04-21",
+        "road_snap_m": 4.155138965,
+        "corridor_offset_km": 1.0475919821964086,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.154146,
+          39.733954
+        ]
+      },
+      "properties": {
+        "id": "afdc_449724",
+        "afdc_id": 449724,
+        "name": "Lakewood, CO",
+        "city": "Lakewood",
+        "state": "CO",
+        "longitude": -105.154146,
+        "latitude": 39.733954,
+        "connector": "TESLA",
+        "network": "RIVIAN_ADVENTURE",
+        "reported_power_kw": 300.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 5.717338663,
+        "corridor_offset_km": 1.0861824778048776,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.30473,
+          37.28014
+        ]
+      },
+      "properties": {
+        "id": "afdc_450027",
+        "afdc_id": 450027,
+        "name": "Toquerville, UT - Tesla Supercharger",
+        "city": "Toquerville",
+        "state": "UT",
+        "longitude": -113.30473,
+        "latitude": 37.28014,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily. NACS partner enabled.",
+        "date_last_confirmed": "2026-04-21",
+        "road_snap_m": 8.768090037,
+        "corridor_offset_km": 1.040846177888748,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.463635,
+          40.885332
+        ]
+      },
+      "properties": {
+        "id": "afdc_456877",
+        "afdc_id": 456877,
+        "name": "Mountain Lakes, NJ Rechargery Relay @ Wawa - US-46",
+        "city": "Mountain Lakes",
+        "state": "NJ",
+        "longitude": -74.463635,
+        "latitude": 40.885332,
+        "connector": "TESLA",
+        "network": "IONNA",
+        "reported_power_kw": 400.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 11.51448313,
+        "corridor_offset_km": 0.7270503603881207,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.417417,
+          41.384584
+        ]
+      },
+      "properties": {
+        "id": "afdc_459635",
+        "afdc_id": 459635,
+        "name": "Walmart EV Charging",
+        "city": "Morris",
+        "state": "IL",
+        "longitude": -88.417417,
+        "latitude": 41.384584,
+        "connector": "TESLA",
+        "network": "WALMART",
+        "reported_power_kw": 400.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-09-14",
+        "road_snap_m": 50.19440573,
+        "corridor_offset_km": 0.6470827072062532,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.332536,
+          35.780675
+        ]
+      },
+      "properties": {
+        "id": "afdc_459665",
+        "afdc_id": 459665,
+        "name": "Terrible's Road House - Tesla Supercharger",
+        "city": "Jean",
+        "state": "NV",
+        "longitude": -115.332536,
+        "latitude": 35.780675,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-10-13",
+        "road_snap_m": 7.767364762,
+        "corridor_offset_km": 0.5491955704877057,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.608273,
+          37.0331
+        ]
+      },
+      "properties": {
+        "id": "afdc_462300",
+        "afdc_id": 462300,
+        "name": "Smith's - Tesla Supercharger",
+        "city": "St. George",
+        "state": "UT",
+        "longitude": -113.608273,
+        "latitude": 37.0331,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 325.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-07-15",
+        "road_snap_m": 10.53019004,
+        "corridor_offset_km": 1.0697661499352362,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.099346,
+          36.803381
+        ]
+      },
+      "properties": {
+        "id": "afdc_465399",
+        "afdc_id": 465399,
+        "name": "Mesquite, NV Rechargery Relay -  W Mesquite Blvd",
+        "city": "Mesquite",
+        "state": "NV",
+        "longitude": -114.099346,
+        "latitude": 36.803381,
+        "connector": "TESLA",
+        "network": "IONNA",
+        "reported_power_kw": 400.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-11-23",
+        "road_snap_m": 6.15685228,
+        "corridor_offset_km": 0.8111169418801413,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.789712,
+          40.813192
+        ]
+      },
+      "properties": {
+        "id": "afdc_470552",
+        "afdc_id": 470552,
+        "name": "Shoemaker's Travel Center - Tesla Supercharger",
+        "city": "Lincoln",
+        "state": "NE",
+        "longitude": -96.789712,
+        "latitude": 40.813192,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 500.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "2026-10-13",
+        "road_snap_m": 23.28924095,
+        "corridor_offset_km": 0.530827201247353,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.001694,
+          34.891723
+        ]
+      },
+      "properties": {
+        "id": "afdc_473669",
+        "afdc_id": 473669,
+        "name": "Burger King - Tesla Supercharger",
+        "city": "Barstow",
+        "state": "CA",
+        "longitude": -117.001694,
+        "latitude": 34.891723,
+        "connector": "TESLA",
+        "network": "Tesla",
+        "reported_power_kw": 500.0,
+        "effective_power_kw": 250.0,
+        "access_hours": "24 hours daily",
+        "date_last_confirmed": "",
+        "road_snap_m": 3.34380318,
+        "corridor_offset_km": 0.13662187455439256,
+        "reachable_from_trip_start_grid": true,
+        "can_finish_after_charging_grid": true,
+        "on_some_feasible_trip_grid": true,
+        "chosen_charging_stop": false
+      }
+    }
+  ]
+}

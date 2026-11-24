@@ -1,0 +1,7 @@
+{
+  "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json?access=public&country=US&fuel_type=ELEC&limit=all&state=ID%2CMN%2CSD%2CWY&status=E",
+  "retrieved_at_utc": "2026-11-23T20:09:15.012542+00:00",
+  "sha256_uncompressed": "8558a69c69ba697c699b2074b22023c2720dedc34bdc83f5c6dc9d66f1e1104d",
+  "bytes_uncompressed": 5403335,
+  "cache_file": "raw/afdc_ID_MN_SD_WY_eb33183ad048.json.gz"
+}

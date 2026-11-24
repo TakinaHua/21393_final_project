@@ -1,0 +1,37 @@
+state,name,selection,crossed_by_straight_line,touched_by_osrm_route,in_straight_line_area,in_osrm_route_area,added_by_osrm_route_area,adjacent_to_crossed,adjacent_to_osrm_route,line_parameter_intervals
+AR,Arkansas,adjacent,False,False,True,False,False,"[""TX"", ""OK"", ""MO""]",[],[]
+AZ,Arizona,crossed,True,True,True,True,False,"[""CA"", ""NM""]","[""CA"", ""CO"", ""NV"", ""UT""]","[[0.08615468864598858, 0.207898159679726]]"
+CA,California,crossed,True,True,True,True,False,"[""AZ""]","[""AZ"", ""NV""]","[[0.0, 0.08615468864598859]]"
+CO,Colorado,crossed,False,True,True,True,False,"[""AZ"", ""NM"", ""OK"", ""KS""]","[""AZ"", ""NE"", ""UT""]",[]
+CT,Connecticut,adjacent,False,False,True,True,False,"[""NY""]","[""NY""]",[]
+DE,Delaware,adjacent,False,False,True,True,False,"[""PA"", ""NJ""]","[""NJ"", ""PA""]",[]
+IA,Iowa,crossed,False,True,True,True,False,"[""MO"", ""IL""]","[""IL"", ""NE""]",[]
+ID,Idaho,adjacent,False,False,False,True,True,[],"[""NV"", ""UT""]",[]
+IL,Illinois,crossed,True,True,True,True,False,"[""MO"", ""IN"", ""KY""]","[""IA"", ""IN""]","[[0.6301762478729762, 0.6928063700595463]]"
+IN,Indiana,crossed,True,True,True,True,False,"[""IL"", ""KY"", ""OH""]","[""IL"", ""OH""]","[[0.6928063700595463, 0.7544092020611498]]"
+KS,Kansas,crossed,True,False,True,True,False,"[""OK"", ""MO""]","[""CO"", ""NE""]","[[0.4423481384102549, 0.5341105624326825]]"
+KY,Kentucky,crossed,True,False,True,True,False,"[""MO"", ""IL"", ""IN"", ""OH"", ""WV""]","[""IL"", ""IN"", ""OH""]","[[0.7544092020611498, 0.7586032584722183]]"
+LA,Louisiana,adjacent,False,False,True,False,False,"[""TX""]",[],[]
+MA,Massachusetts,adjacent,False,False,True,True,False,"[""NY""]","[""NY""]",[]
+MD,Maryland,adjacent,False,False,True,True,False,"[""WV"", ""PA""]","[""PA""]",[]
+MI,Michigan,adjacent,False,False,True,True,False,"[""IN"", ""OH""]","[""IN"", ""OH""]",[]
+MN,Minnesota,adjacent,False,False,False,True,True,[],"[""IA""]",[]
+MO,Missouri,crossed,True,False,True,True,False,"[""OK"", ""KS"", ""IL"", ""KY""]","[""IA"", ""IL"", ""NE""]","[[0.5341105624326825, 0.6301762478729762]]"
+NE,Nebraska,crossed,False,True,True,True,False,"[""KS"", ""MO""]","[""CO"", ""IA""]",[]
+NJ,New Jersey,crossed,True,True,True,True,False,"[""PA"", ""NY""]","[""NY"", ""PA""]","[[0.9756908036802351, 0.9995971445314651]]"
+NM,New Mexico,crossed,True,False,True,True,False,"[""AZ"", ""TX"", ""OK""]","[""AZ"", ""CO"", ""UT""]","[[0.207898159679726, 0.3436725740127857]]"
+NV,Nevada,crossed,False,True,True,True,False,"[""CA"", ""AZ""]","[""AZ"", ""CA"", ""UT""]",[]
+NY,New York,crossed,True,True,True,True,False,"[""PA"", ""NJ""]","[""NJ"", ""PA""]","[[0.9995971445314651, 1.0]]"
+OH,Ohio,crossed,True,True,True,True,False,"[""IN"", ""KY"", ""WV"", ""PA""]","[""IN"", ""PA""]","[[0.7586032584722184, 0.8448888994665015]]"
+OK,Oklahoma,crossed,True,False,True,True,False,"[""NM"", ""TX"", ""KS"", ""MO""]","[""CO""]","[[0.3675264608667887, 0.4423481384102549]]"
+OR,Oregon,adjacent,False,False,True,True,False,"[""CA""]","[""CA"", ""NV""]",[]
+PA,Pennsylvania,crossed,True,True,True,True,False,"[""OH"", ""WV"", ""NJ"", ""NY""]","[""NJ"", ""NY"", ""OH""]","[[0.8527337618819101, 0.9756908036802352]]"
+SD,South Dakota,adjacent,False,False,False,True,True,[],"[""IA"", ""NE""]",[]
+TN,Tennessee,adjacent,False,False,True,False,False,"[""MO"", ""KY""]",[],[]
+TX,Texas,crossed,True,False,True,False,False,"[""NM"", ""OK""]",[],"[[0.3436725740127857, 0.36752646086678875]]"
+UT,Utah,crossed,False,True,True,True,False,"[""AZ"", ""NM""]","[""AZ"", ""CO"", ""NV""]",[]
+VA,Virginia,adjacent,False,False,True,False,False,"[""KY"", ""WV""]",[],[]
+VT,Vermont,adjacent,False,False,True,True,False,"[""NY""]","[""NY""]",[]
+WI,Wisconsin,adjacent,False,False,True,True,False,"[""IL""]","[""IA"", ""IL""]",[]
+WV,West Virginia,crossed,True,False,True,True,False,"[""KY"", ""OH"", ""PA""]","[""OH"", ""PA""]","[[0.8448888994665015, 0.8527337618819101]]"
+WY,Wyoming,adjacent,False,False,False,True,True,[],"[""CO"", ""NE"", ""UT""]",[]
