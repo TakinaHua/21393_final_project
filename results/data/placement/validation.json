@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "configurations": 7422,
+  "threshold_decisions": 1608,
+  "checks": [
+    "all 100 fixed random seeds retained",
+    "threshold minima independently recomputed from complete enumeration",
+    "nondecreasing cost as required coverage rises",
+    "infeasibility monotonicity",
+    "selected sites achieve reported time and coverage",
+    "all reported frontier points nondominated",
+    "no changes to inner vehicle or road costs"
+  ]
+}

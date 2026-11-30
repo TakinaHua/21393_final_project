@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "fresh_trip_answers_compared": 26196000,
+  "max_time_difference_min": 0,
+  "result_tables_matching": [
+    "configurations.csv",
+    "decisions.csv",
+    "pareto.csv",
+    "summary.csv"
+  ],
+  "existing_experiment_files_unchanged": true,
+  "new_latex_pdf_or_report_files": false
+}
