@@ -129,3 +129,13 @@ reserve boundaries, disconnected/empty graphs, and path reconstruction.
 Compare reduction against independent exhaustive simple-path enumeration on
 tiny random graphs. Render and inspect example plots. Keep any future routing
 claims separate from these preprocessing checks.
+
+
+## Integrated Problem 2 experiment
+
+- The authorized final placement workflow is `problem2.ipynb`, supported by the `problem2` Python package. Commands run from the project root with `python -B -m problem2.<module>`.
+- Use the shared root `ev_model.py` and `model_config.json`. The placement SOC override is 50% in `problem2/experiment_config.json`; do not change the routing experiment's default SOC.
+- Preserve the final 16-node example and 100 fixed 60-node maps, all 3,540 ordered pairs per random map, two station densities, and exhaustive one-/two-station evaluation under coverage constraints. These assumptions are already authorized, not open choices.
+- Raw placement inputs and arrays live in `data/placement/`, final results in `results/data/placement/`, and experimental PNGs in `results/assets/placement/`.
+- This integration is for experiments only. Do not introduce Problem 2 LaTeX/PDF/report-generation files. Solver binaries and verification temporary files belong in the system temporary directory.
+- Existing Problem 1 and LA–New York code is independent of the placement module and must remain runnable.

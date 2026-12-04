@@ -1,9 +1,9 @@
-# Operations Research 2 Final Project: EV Routing
+# Operations Research 2 Final Project: EV Routing and Station Placement
 
 Open **routes.ipynb** to find the fastest feasible route and its charging plan. The main example uses direct implicit Dijkstra. The notebook also contains the generator, optional preprocessing, supporting scaling measurements and final validation. Model 3 parameters are in `model_config.json`; charging uses constant power with no taper or stop setup fee.
 
 ```sh
-cd 21393_final_project
+cd 21393_new
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -16,24 +16,30 @@ kernel name is fine when the dependencies are installed.
 
 Change `GRAPH_SIZES`, charger probabilities, road density, seeds, query count and timing repetitions at the beginning of the scaling cell. The grid solves a conservative approximation to continuous charging. Use direct search for a one-off trip; reusable reduction is available for repeated queries when setup can be amortized. The comparisons are supporting implementation measurements, not the project objective.
 
-## Overleaf
+## Problem 2: station placement
 
-**`results/` is the complete Overleaf folder.** Upload that folder's contents, or zip its contents and upload the ZIP as a new project. Select `main.tex` as the main document. It compiles without Python or access to the parent folder.
+Open **[problem2.ipynb](problem2.ipynb)** for the final placement experiment. It reads saved results by default. The experiment uses one 16-node example and 100 fixed 60-node networks, 50% initial SOC, all ordered distinct demand pairs, and one or two new 150 kW stations under minimum coverage requirements.
 
-```text
-results/
-  main.tex
-  assets/       figures
-  data/         measured JSON and CSV tables
-```
+Implementation lives in `problem2/`. It reuses the project's `ev_model.py` and `model_config.json`; the placement-specific initial SOC is set separately in `problem2/experiment_config.json`.
 
-After rerunning the notebook, update the report with:
+From the project root:
 
 ```sh
-python build_findings.py
+python -B -m problem2.analyze
+python -B -m problem2.plot_results
 ```
 
-Compiled report PDFs, LaTeX auxiliary files and HTML previews are not kept in the working project.
+To rerun the complete experiment using four processes:
+
+```sh
+python -B -m problem2.run_experiment --workers 4 --force
+python -B -m problem2.analyze
+python -B -m problem2.plot_results
+```
+
+Raw inputs and complete trip arrays are in `data/placement/`; analysis exports are in `results/data/placement/`; experimental PNGs are in `results/assets/placement/`. Full reruns require a C++17 compiler. See **[problem2/README.md](problem2/README.md)** for file descriptions, data layout, reproducible versions and validation commands.
+
+The integration adds experiment code and saved data only; it does not add report-generation or LaTeX/PDF files. Existing routing and LA–New York experiment code remains separate.
 
 ## LA–New York: two notebooks
 
