@@ -1,0 +1,114 @@
+--- a/main.tex
++++ b/main.tex
+@@ -36,22 +36,23 @@
+ \subsection{Problem Description}
+ We study two related optimization problems. First, given a directed road network, existing charging stations, and an origin--destination pair, we choose a route and partial charging amounts that minimize driving plus charging time. The vehicle must retain at least $10\%$ of usable battery capacity throughout the trip. Repeated visits are allowed when a charging detour requires returning to a road junction. \\
+ 
+-\noindent Second, we select one or two new stations from eligible city sites using exhaustive evaluation of eligible single sites and unordered pairs. The objective is to minimize weighted average optimal trip time across origin--destination pairs. Each trip uses the same battery-constrained routing model on the network with the selected stations.
++\noindent Second, we select one or two new stations from eligible city sites using exhaustive evaluation of eligible single sites and unordered pairs. The objective is to minimize the equally weighted mean optimal trip time over a fixed baseline-feasible set of origin--destination pairs, subject to a minimum coverage requirement over all demand pairs. Each trip uses the same battery-constrained routing model on the network with the selected stations.
+ 
+ \subsection{Project Objectives}
+ The project addresses minimum-time routing and the placement of one or two new
+-charging stations. Sections 2--3 define both problems, and
++charging stations. Sections~\ref{sec:model}--\ref{sec:notation} define both problems, and
+ Section~\ref{sec:proposed-algorithms} develops the routing solver used to evaluate
+ trips. The experimental study has two settings: synthetic networks and
+ a sampled Los Angeles--New York location network. The completed experiments
+ cover synthetic routing and this observed corridor; their setup and results are
+ reported in Sections~\ref{sec:datasets}--\ref{sec:real-world-design} and
+ Sections~\ref{sec:example-result}--\ref{sec:real-world-results}. \textcolor{red}{Station-placement
+-evaluation remains reserved in Section~\ref{sec:placement-design}. Road preprocessing and scaling measurements in
++evaluation is described in Section~\ref{sec:placement-experiment}, with results in Section~\ref{sec:placement-results}. Road preprocessing and scaling measurements in
+ Section~\ref{sec:scaling-results} support the routing implementation.}
+ 
+ \newpage
+ \section{Model Definitions and Assumptions}
++\label{sec:model}
+ % Included: sections/02-01-road-network
+ \subsection{Road Network and Graph Representation}
+ \label{sec:road-network}
+@@ -148,7 +149,8 @@
+ $s,d$ & Distinct origin and destination \\
+ $C,K$ & Existing compatible stations and eligible candidate sites, with \mbox{$C\cap K=\varnothing$} \\
+ $A$ & Available stations: $A=C$ before construction and $A=C\cup S$ after construction \\
+-$\ell_{ij},t_{ij},e_{ij}$ & Road distance (km), driving time (min), and energy requirement (kWh) \\
++$\ell_{ij},v_{ij}$ & Road distance (km) and directional speed (km/h) \\
++$t_{ij},e_{ij}$ & Driving time (min) and energy requirement (kWh) \\
+ $B,B_0,B_{\min}$ & Battery capacity, initial energy, and reserve $B_{\min}=0.1B$ (kWh) \\
+ $\rho,p_i$ & Consumption rate (kWh/km) and effective charging power at site $i$ (kW) \\
+ $\Delta,\widehat e_{ij}$ & Energy-grid spacing and upward-rounded road consumption (kWh) \\
+@@ -158,9 +160,11 @@
+ $S,h$ & Selected new sites $S\subseteq K$ and fixed station count $|S|=h\in\{1,2\}$ \\
+ $R$ & All demand pairs $r=(s_r,d_r)$ included in service coverage \\
+ $R_0$ & Fixed nonempty baseline-feasible subset of $R$ used to evaluate mean time \\
+-$J(S)$ & Mean optimal trip time over the fixed set $R_0$ \\
+-$\gamma,\operatorname{Cov}(S)$ & Required coverage and the fraction of pairs in $R$ with a feasible trip \\
+-$\widehat T^\Delta_{sd},\widehat J_\Delta$ & Trip optimum and mean time evaluated on the conservative energy grid \\
++$J(S)$ & Mean optimal trip time over the fixed set $R_0$ (min) \\
++$\gamma,\operatorname{Cov}(S)$ & Required coverage fraction in $[0,1]$ and the feasible fraction of $R$ \\
++$\widehat T^\Delta_{sd},\widehat J_\Delta$ & Grid-optimal trip time ($+\infty$ if infeasible) and mean grid trip time (min) \\
++$\mathbf{1}\{\cdot\}$ & Indicator: 1 if the stated condition holds, and 0 otherwise \\
++$N,\alpha$ & Physical node count and existing-charger probability in synthetic networks \\
+ \bottomrule
+ \end{tabular}
+ \end{table}
+@@ -198,7 +202,7 @@
+ 
+ \subsection{Problem 2: Optimal Charging-Station Locations}
+ \label{sec:placement-problem}
+-Using the routing model in \textcolor{red}{Sections 2--3.1}, fix a station count $h\in\{1,2\}$ and select $h$ new stations from the eligible sites $K$. A selection $S\subseteq K$ with $|S|=h$ makes charging available at $A=C\cup S$, without changing roads or existing stations. We minimize mean optimal trip time for a fixed set of trips, subject to a minimum service coverage over all demand pairs.
++Using the routing model in \textcolor{red}{Sections~\ref{sec:model}--\ref{sec:routing-problem}}, fix a station count $h\in\{1,2\}$ and select $h$ new stations from the eligible sites $K$. A selection $S\subseteq K$ with $|S|=h$ makes charging available at $A=C\cup S$, without changing roads or existing stations. We minimize mean optimal trip time for a fixed set of trips, subject to a minimum service coverage over all demand pairs.
+ 
+ \paragraph{Two fixed sets of trips.}
+ Let $R$ contain all demand pairs $r=(s_r,d_r)$ in the scenario. Let $R_0\subseteq R$ be a nonempty set of trips feasible before construction, fixed as specified in Section~\ref{sec:placement-experiment}. Mean time is evaluated on $R_0$; coverage is evaluated on $R$. Both sets remain unchanged when $S$ changes. All trips have the same initial energy $B_0$ and count equally within their respective averages. Define
+@@ -221,7 +225,7 @@
+ Every trip in $R_0$ remains feasible because existing chargers and roads remain available. Thus no additional feasibility constraint for $R_0$ is needed. Each trip independently reoptimizes its route and partial charging amounts after the same stations $S$ are selected.
+ 
+ \paragraph{What the constraint measures.}
+-We test $\gamma\in\{0,0.8,0.9,1\}$. At $\gamma=0$, the problem selects stations only to minimize time on $R_0$; at $\gamma=1$, all of $R$ must be served. At least $\lceil\gamma|R|\rceil$ pairs must be feasible. If no selection of $h$ eligible sites meets this requirement, the case is reported as infeasible. Newly served trips improve coverage but do not enter the time average. 
++We test $\gamma\in\{0,0.8,0.9,1\}$. At $\gamma=0$, the problem selects stations only to minimize time on $R_0$; at $\gamma=1$, all of $R$ must be served. At least $\lceil\gamma|R|\rceil$ pairs must be feasible. If no selection of $h$ eligible sites meets this requirement, the case is reported as infeasible. Newly served trips improve coverage but do not enter the time average.
+ 
+ \paragraph{Numerical evaluation.}
+ For $h=1$, evaluate every site in $K$; for $h=2$, evaluate every unordered pair. The Section~\ref{sec:battery-dijkstra} solver returns the conservative-grid optimum $\widehat T^{\Delta}_{sd}$, with $+\infty$ for a grid-infeasible trip. Substituting these values into the mean defines $\widehat J_\Delta(S)$; the coverage test likewise uses finite grid trip times. All reported placement results use these grid evaluations, including the baseline tests defining $R_0$. Exhaustive evaluation is optimal over the declared $K$ for this grid model, rather than the continuous charging problem. \\
+@@ -402,7 +406,7 @@
+ The completed routing study uses synthetic networks and an observed sampled
+ Los Angeles--New York corridor. The two experiments use the same Model 3
+ parameters and implicit state search, with different sources of driving legs.
+-Station-placement evaluation remains to be completed.
++The completed station-placement study uses controlled and repeated synthetic networks.
+ 
+ \subsection{Problem 1: Minimum-Time EV Routing}
+ \subsubsection{Experiment 1: Synthetic networks}
+@@ -606,9 +610,9 @@
+ \paragraph{Repeated 60-location networks.}
+ All 100 fixed seeds are retained: 21393--21402 and $23000+1000j$ for $j=0,\ldots,89$. For $N=60$, connect each vertex $i>0$ to a uniformly chosen earlier vertex, add both directions, and add independent undirected links with probability $2/(N-1)$, merging duplicates. Each link has a distance drawn uniformly from $70,80,\ldots,120$ km; each direction independently receives speed 60, 80 or 100 km/h. Plot coordinates do not determine road costs.\\
+ 
+-\noindent Eight vertices sampled uniformly without replacement are declared eligible city sites, constituting all of $K$ for that map. The other vertices represent road locations outside the eligible-site set; being non-charging alone does not make a vertex eligible for construction. Candidate locations and access roads are present from the start. No candidate initially has a charger. Each of the remaining 52 vertices has an existing station with probability $\alpha=0.15$ or $0.35$, using the probability notation of \textcolor{red}{Section 5.1}. These probabilities give expected existing counts 7.8 and 18.2. Potential ratings are sampled from 50, 75, 100, 150 and 250 kW. Nested station masks keep the sparser $C$ contained in the denser $C$. Roads, powers, $K$ and $R$ are otherwise identical for the two settings on a map.\\
+-
+-\noindent Every ordered pair of distinct vertices is included: $R=\{(s,d)\in V\times V:s\ne d\}$, so $|R|=3540$. This is a uniform hypothetical service population, not measured traffic. To compare densities on the same time population, $R_0$ contains exactly the pairs feasible on the grid with existing stations at both probabilities. This intersection is computed once per map, before evaluating any new stations; it is nonempty on every saved map and is held fixed for both densities. 
++\noindent Eight vertices sampled uniformly without replacement are declared eligible city sites, constituting all of $K$ for that map. The other vertices represent road locations outside the eligible-site set; being non-charging alone does not make a vertex eligible for construction. Candidate locations and access roads are present from the start. No candidate initially has a charger. Each of the remaining 52 vertices has an existing station with probability $\alpha=0.15$ or $0.35$, using the probability notation of \textcolor{red}{Section~\ref{sec:datasets}}. These probabilities give expected existing counts 7.8 and 18.2. Potential ratings are sampled from 50, 75, 100, 150 and 250 kW. Nested station masks keep the sparser $C$ contained in the denser $C$. Roads, powers, $K$ and $R$ are otherwise identical for the two settings on a map.\\
++
++\noindent Every ordered pair of distinct vertices is included: $R=\{(s,d)\in V\times V:s\ne d\}$, so $|R|=3540$. This is a uniform hypothetical service population, not measured traffic. To compare densities on the same time population, $R_0$ contains exactly the pairs feasible on the grid with existing stations at both probabilities. This intersection is computed once per map, before evaluating any new stations; it is nonempty on every saved map and is held fixed for both densities.
+ 
+ \paragraph{Evaluation protocol.}
+ All configurations use the same implicit grid solver. All time-optimal ties are retained. A displayed recommendation breaks a time tie by greater coverage and then lexical site order. A coverage constraint \emph{requires a change} only if every unconstrained time-optimal selection fails that requirement. We report infeasible cases separately. Mean extra time across maps conditions on feasibility, with the number of contributing maps always reported.
+@@ -851,7 +855,7 @@
+ \end{figure}
+ 
+ \paragraph{A larger network example.}
+-The first predeclared 60-location map (seed 21393, $\alpha=0.15$) has 216 directed roads, seven existing stations and eight eligible sites. With $h=2$, the unconstrained optimum $S=\{5,53\}$ serves 2,750/3,540 pairs (77.68\%) with $\widehat J_{\Delta}=252.716$ minutes. Requiring 80\% changes the optimum to $\{15,53\}$: 2,849/3,540 pairs (80.48\%) are served with 255.434 minutes. Replacing candidate 5 by candidate 15 therefore serves 99 additional pairs at an extra 2.718 minutes on the fixed $R_0$. 
++The first predeclared 60-location map (seed 21393, $\alpha=0.15$) has 216 directed roads, seven existing stations and eight eligible sites. With $h=2$, the unconstrained optimum $S=\{5,53\}$ serves 2,750/3,540 pairs (77.68\%) with $\widehat J_{\Delta}=252.716$ minutes. Requiring 80\% changes the optimum to $\{15,53\}$: 2,849/3,540 pairs (80.48\%) are served with 255.434 minutes. Replacing candidate 5 by candidate 15 therefore serves 99 additional pairs at an extra 2.718 minutes on the fixed $R_0$.
+ \begin{figure}[H]
+ \centering\includegraphics[width=\linewidth]{results/assets/placement_final_random_example.png}
+ \caption{The first fixed 60-location map. Blue node 5 is selected only by the time-optimal plan, amber node 15 only by the 80\%-coverage plan, and teal node 53 by both. Teal squares are existing chargers; outlined circles are other eligible sites. The annotations compare the plans. Each line has two directional costs; plot positions are not geographic distances.}\label{fig:placement-larger}
+@@ -924,8 +928,8 @@
+ recover the chosen roads and charging amounts. The synthetic examples and completed LA--New York corridor study demonstrate
+ feasible routes and partial-charging plans under the specified Model 3 assumptions.
+ Reusable road reduction and scaling experiments support the implementation.
+-The LA--New York result is optimal on the sampled grid network; the remaining
+-optimization task is evaluating new station locations.\\
++The LA--New York result is optimal on the sampled grid network; the placement
++study evaluates new station locations under explicit coverage requirements.\\
+ 
+ % TODO: Extend the conclusion with station-placement findings.
+ \noindent The station-placement study shows that minimum service requirements can change the preferred locations of new chargers. Under a fixed one- or two-station budget, broader coverage may require sacrificing part of the time benefit for existing trips, although this cost is not universal. Additional stations improve attainability in some settings but do not guarantee full coverage. Station locations should therefore be evaluated against an explicit service target as well as trip time.
