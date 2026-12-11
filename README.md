@@ -1,5 +1,7 @@
 # Operations Research 2 Final Project: EV Routing and Station Placement
 
+**Paper:** [EV_Route_Optimization_and_Charging_Station_Placement.pdf](EV_Route_Optimization_and_Charging_Station_Placement.pdf) — Barry Hua, Hannah Qian, Haochen Yang, Mark Yu (December 2026). Source: `results/main.tex`.
+
 Open **routes.ipynb** to find the fastest feasible route and its charging plan. The main example uses direct implicit Dijkstra. The notebook also contains the generator, optional preprocessing, supporting scaling measurements and final validation. Model 3 parameters are in `model_config.json`; charging uses constant power with no taper or stop setup fee.
 
 ```sh
