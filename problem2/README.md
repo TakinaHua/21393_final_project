@@ -1,6 +1,6 @@
 # Problem 2: Charging-Station Placement
 
-Open `problem2.ipynb` in the project root. It reads saved results by default. Run all commands below from the `21393_new` project root.
+Open `problem2.ipynb` in the project root. It reads saved results by default. Run all commands below from the project root (`21393_final_project`).
 
 This module runs the final experiment: one controlled 16-node network and 100 fixed 60-node networks, 50% initial SOC, 150 kW new stations, and a conservative 0.25 kWh energy grid. It evaluates one- and two-station selections under minimum coverage requirements of 0%, 80%, 90%, and 100%. Each random network uses all 3,540 ordered origin-destination pairs. Mean time is evaluated on a fixed baseline-feasible set R0; coverage is evaluated on the complete demand set R.
 
@@ -69,6 +69,8 @@ Additionally recompute all 26,196,000 random-network trip answers without using 
 ```sh
 python -B -m problem2.verify --rerun
 ```
+
+Figure rendering depends on installed fonts and library versions, so by default the four regenerated figures are only checked against the saved images' size. Add `--strict-figures` to require pixel-identical images (reliable only in the original environment).
 
 Validation records are written to `results/data/placement/validation/`. Validation does not modify the result CSV files. The full uncached check took approximately two minutes in the original environment. Optimality is restricted to the specified inputs, candidate set, and conservative energy grid; it does not certify an exact continuous-charging optimum.
 

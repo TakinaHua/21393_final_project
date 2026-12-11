@@ -3,7 +3,8 @@
 Open **routes.ipynb** to find the fastest feasible route and its charging plan. The main example uses direct implicit Dijkstra. The notebook also contains the generator, optional preprocessing, supporting scaling measurements and final validation. Model 3 parameters are in `model_config.json`; charging uses constant power with no taper or stop setup fee.
 
 ```sh
-cd 21393_new
+git clone https://github.com/TakinaHua/21393_final_project.git
+cd 21393_final_project
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -11,8 +12,7 @@ python -m jupyter lab
 ```
 
 Select the Python environment containing those dependencies as the notebook
-kernel. The saved notebooks were run with the local `pde` kernel; a different
-kernel name is fine when the dependencies are installed.
+kernel (the notebooks use the standard `python3` kernel name).
 
 Change `GRAPH_SIZES`, charger probabilities, road density, seeds, query count and timing repetitions at the beginning of the scaling cell. The grid solves a conservative approximation to continuous charging. Use direct search for a one-off trip; reusable reduction is available for repeated queries when setup can be amortized. The comparisons are supporting implementation measurements, not the project objective.
 

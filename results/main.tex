@@ -10,7 +10,6 @@
 \usepackage{algorithm}
 \usepackage[noend]{algpseudocode}
 \usepackage{hyperref}
-\usepackage{xeCJK}
 
 \title{Electric Vehicle Route Optimization and Charging Station Placement\\\large Battery-Aware Minimum-Time Routing}
 \author{}
@@ -693,21 +692,21 @@ one-time path preprocessing. No shortest-path answers are cached.
 \toprule
 $N$ & $\alpha$ & Orig. query & Red. query & Orig. batch & Red. batch & Ratio \\
 \midrule
-64 & 25\% & 7.205 & 3.769 & 381.965 & 170.628 & 2.308 \\
-64 & 50\% & 9.774 & 8.430 & 534.722 & 371.345 & 1.385 \\
-64 & 75\% & 13.964 & 13.873 & 566.478 & 627.963 & 0.905 \\
-256 & 25\% & 70.060 & 25.342 & 2,461.742 & 1,198.479 & 2.137 \\
-256 & 50\% & 61.251 & 78.233 & 3,290.168 & 2,958.734 & 1.116 \\
-256 & 75\% & 109.620 & 103.946 & 3,980.048 & 4,125.846 & 0.968 \\
-1,024 & 25\% & 529.088 & 168.217 & 16,797.247 & 7,676.000 & 2.259 \\
-1,024 & 50\% & 605.961 & 510.428 & 21,011.634 & 18,640.725 & 1.146 \\
-1,024 & 75\% & 760.680 & 780.166 & 24,875.183 & 25,628.361 & 0.944 \\
+64 & 25\% & 11.139 & 5.390 & 595.352 & 263.522 & 2.322 \\
+64 & 50\% & 15.667 & 12.951 & 758.657 & 628.688 & 1.244 \\
+64 & 75\% & 25.671 & 23.193 & 1,211.558 & 969.794 & 1.151 \\
+256 & 25\% & 102.826 & 44.784 & 3,916.261 & 2,164.528 & 1.889 \\
+256 & 50\% & 162.569 & 91.839 & 4,995.571 & 4,031.680 & 1.264 \\
+256 & 75\% & 164.846 & 169.772 & 5,950.728 & 6,123.229 & 0.988 \\
+1,024 & 25\% & 610.231 & 254.007 & 21,225.897 & 10,371.623 & 1.977 \\
+1,024 & 50\% & 794.028 & 791.350 & 28,741.605 & 27,165.417 & 1.052 \\
+1,024 & 75\% & 1,267.571 & 1,225.202 & 39,757.974 & 41,185.488 & 0.993 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 
-\noindent Including all preprocessing, universal reduction improved the measured 32-query total in 6 of 9 size/probability settings. This is an implementation tradeoff, rather than a requirement for computing the fastest route.
+\noindent Including all preprocessing, universal reduction improved the measured 32-query total in 7 of 9 size/probability settings. This is an implementation tradeoff, rather than a requirement for computing the fastest route.
 
 \begin{figure}[H]
 \centering
@@ -827,7 +826,7 @@ The results distinguish two planning questions: which eligible sites minimize ti
 
 \paragraph{A controlled construction decision.}
 \begin{figure}[H]
-\centering\includegraphics[width=\linewidth]{results/assets/placement_final_network.png}
+\centering\includegraphics[width=\linewidth]{results/assets/placement/placement_final_network.png}
 \caption{Controlled placement network from Section~\ref{sec:placement-experiment}. Teal squares are existing stations; amber outlined circles are the six eligible sites in $K$. Lines represent both road directions, with directional costs specified in the design. Layout is schematic.}\label{fig:placement-controlled}
 \end{figure}
 
@@ -850,14 +849,14 @@ $h$ & Required coverage & Selected $S$ & Served & $\widehat J_{\Delta}$ & Extra 
 \bottomrule\end{tabular}
 \end{table}
 \begin{figure}[H]
-\centering\includegraphics[width=\linewidth]{results/assets/placement_final_frontier.png}
+\centering\includegraphics[width=\linewidth]{results/assets/placement/placement_final_frontier.png}
 \caption{Selections on the same controlled network at each fixed $h$. Blue marks the time optimum, amber the broader-coverage optimum; pale points are dominated choices. The gray cross is the no-construction baseline. Dashed arrows show the change of plan, not intermediate feasible selections.}\label{fig:placement-tradeoff}
 \end{figure}
 
 \paragraph{A larger network example.}
 The first predeclared 60-location map (seed 21393, $\alpha=0.15$) has 216 directed roads, seven existing stations and eight eligible sites. With $h=2$, the unconstrained optimum $S=\{5,53\}$ serves 2,750/3,540 pairs (77.68\%) with $\widehat J_{\Delta}=252.716$ minutes. Requiring 80\% changes the optimum to $\{15,53\}$: 2,849/3,540 pairs (80.48\%) are served with 255.434 minutes. Replacing candidate 5 by candidate 15 therefore serves 99 additional pairs at an extra 2.718 minutes on the fixed $R_0$.
 \begin{figure}[H]
-\centering\includegraphics[width=\linewidth]{results/assets/placement_final_random_example.png}
+\centering\includegraphics[width=\linewidth]{results/assets/placement/placement_final_random_example.png}
 \caption{The first fixed 60-location map. Blue node 5 is selected only by the time-optimal plan, amber node 15 only by the 80\%-coverage plan, and teal node 53 by both. Teal squares are existing chargers; outlined circles are other eligible sites. The annotations compare the plans. Each line has two directional costs; plot positions are not geographic distances.}\label{fig:placement-larger}
 \end{figure}
 
